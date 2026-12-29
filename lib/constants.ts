@@ -123,6 +123,7 @@ export const GALLERY_IMAGES = [
   { url: "/images/sapzurro/playa-bonita-swing.jpg", alt: "Playa Bonita swing" },
   { url: "/images/cabin/room-2.jpg", alt: "The Captain's Cabin — propeller and TV" },
   { url: "/images/sapzurro/bay-panorama.jpg", alt: "Sapzurro bay panorama" },
+  { url: "/images/sapzurro/capurgana-golden-hour.jpg", alt: "Golden hour over the sea, Capurganá" },
   { url: "/images/cabin/bath-outdoor.jpg", alt: "Outdoor herbal bathtub" },
   { url: "/images/cabin/facade-wide.jpg", alt: "Cabaña Sancibrian — jungle backdrop" },
   { url: "/images/cabin/facade-angle.jpg", alt: "Cabaña Sancibrian — terrace and architecture" },
