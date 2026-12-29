@@ -212,6 +212,8 @@ export default function CabinPage() {
                 </div>
                 <div className="text-sm text-perla/70 mb-1">{t.pricing.currency}</div>
                 <div className="text-sm text-perla/50">{t.pricing.highSeasonUSD}</div>
+                <div className="mt-4 text-sm text-perla/70">{t.pricing.highSeasonTerms}</div>
+                <div className="mt-1 text-sm text-perla/70">{t.pricing.extraGuest}</div>
               </motion.div>
 
               {/* Mid Season */}
@@ -234,6 +236,8 @@ export default function CabinPage() {
                 </div>
                 <div className="text-sm text-perla/70 mb-1">{t.pricing.currency}</div>
                 <div className="text-sm text-perla/50">{t.pricing.midSeasonUSD}</div>
+                <div className="mt-4 text-sm text-perla/70">{t.pricing.midSeasonTerms}</div>
+                <div className="mt-1 text-sm text-perla/70">{t.pricing.extraGuest}</div>
               </motion.div>
 
               {/* Low Season */}
@@ -256,6 +260,8 @@ export default function CabinPage() {
                 </div>
                 <div className="text-sm text-perla/70 mb-1">{t.pricing.currency}</div>
                 <div className="text-sm text-perla/50">{t.pricing.lowSeasonUSD}</div>
+                <div className="mt-4 text-sm text-perla/70">{t.pricing.lowSeasonTerms}</div>
+                <div className="mt-1 text-sm text-perla/70">{t.pricing.extraGuest}</div>
               </motion.div>
             </div>
 

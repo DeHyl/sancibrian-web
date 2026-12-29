@@ -152,8 +152,8 @@ export default async function LocaleLayout({
     ],
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "Starlink WiFi", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Air Conditioning", value: true },
-      { "@type": "LocationFeatureSpecification", name: "24/7 Electricity (BatX Backup)", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Inverter Air Conditioning", value: true },
+      { "@type": "LocationFeatureSpecification", name: "24/7 Electricity (Solar, Battery & Grid)", value: true },
       { "@type": "LocationFeatureSpecification", name: "Netflix", value: true },
       { "@type": "LocationFeatureSpecification", name: "Amazon Alexa", value: true },
       { "@type": "LocationFeatureSpecification", name: "Steps from Playa Bonita (Sapzurro's main beach)", value: true },

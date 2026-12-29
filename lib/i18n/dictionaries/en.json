@@ -42,7 +42,7 @@
     "sectionDescription": "Where modern amenities meet Caribbean paradise. Everything you need for the perfect remote work retreat.",
     "featured": "Featured",
     "items": [
-      { "title": "24/7 Electricity", "description": "Air conditioning on grid power. Personal fans on BatX battery backup. One of the few in the region with zero interruptions." },
+      { "title": "24/7 Electricity", "description": "Low-consumption inverter air conditioning that runs on solar panels, batteries or town power. One of the few in the region with zero interruptions." },
       { "title": "Starlink Internet", "description": "High-speed satellite connection. Perfect for digital nomads and remote work." },
       { "title": "Steps from Playa Bonita", "description": "Just a few steps from Sapzurro's main beach, tucked behind the shore. Wake up to the sound of waves." },
       { "title": "Outdoor Bath", "description": "Wood-fire heated herbal bath with flowers and plants under the stars — upon request. A truly unique ritual." },
@@ -87,37 +87,41 @@
       "Premium bedding and comfortable mattresses",
       "Vintage aviation art and décor",
       "Hand-curated minibar",
-      "Air conditioning (on grid power)",
-      "Personal fans (on BatX battery backup)",
+      "Low-consumption inverter air conditioning (solar, battery or town power)",
+      "Personal fans",
       "Wood-fire herbal bath (upon request)",
       "Beach access"
     ],
     "pricing": {
       "title": "Rates",
-      "subtitle": "All rates are per person, per night. Minimum 2 guests.",
+      "subtitle": "All rates are per person, per night.",
       "highSeason": "High Season",
       "midSeason": "Mid Season",
       "lowSeason": "Low Season",
-      "highSeasonDates": "Dec · Jan · Feb · Jul · Aug",
-      "midSeasonDates": "Mar · Apr · Nov",
-      "lowSeasonDates": "May · Jun · Sep · Oct",
-      "highSeasonPrice": "$149,900",
-      "midSeasonPrice": "$124,900",
-      "lowSeasonPrice": "$99,900",
+      "highSeasonDates": "Apr · Jul - Aug · Dec - Jan",
+      "midSeasonDates": "Mar · May · Sep · Nov",
+      "lowSeasonDates": "Feb · Jun · Oct",
+      "highSeasonPrice": "$249,900",
+      "midSeasonPrice": "$199,900",
+      "lowSeasonPrice": "$149,900",
       "currency": "COP / person / night",
-      "highSeasonUSD": "≈ USD $37",
-      "midSeasonUSD": "≈ USD $31",
-      "lowSeasonUSD": "≈ USD $25",
+      "highSeasonUSD": "≈ USD $73",
+      "midSeasonUSD": "≈ USD $59",
+      "lowSeasonUSD": "≈ USD $44",
+      "highSeasonTerms": "Min. 2 nights · Min. 2 guests · Base occupancy 4",
+      "midSeasonTerms": "Min. 2 nights · Min. 1 guest · Base occupancy 4",
+      "lowSeasonTerms": "Min. 2 nights · Min. 1 guest · Base occupancy 4",
+      "extraGuest": "Additional guest (floor mattress): $75,000 COP / night",
       "includes": "Every rate includes:",
       "includesList": [
         "Access to Hangar Cafe 24/7",
         "Starlink WiFi",
-        "AC on grid · fans on BatX backup",
+        "Inverter AC on solar, battery or grid power · fans",
         "Dock pickup on arrival",
         "Pre-trip logistics support via WhatsApp"
       ],
-      "note": "Rates may vary on Airbnb and Booking.com. For the best rate, contact us directly.",
-      "bookDirect": "Book Direct (Best Rate)"
+      "note": "Airbnb uses dynamic pricing that changes with dates and demand, and Booking.com rates may also vary. Contact us directly to book at these rates.",
+      "bookDirect": "Book direct, no platform fees"
     }
   },
   "cafe": {
@@ -197,7 +201,7 @@
       },
       {
         "question": "What's included in my stay?",
-        "answer": "Accommodation with Starlink WiFi, 24/7 electricity, air conditioning (on grid power), personal fans (on battery backup), premium linens and towels, and access to Hangar Café. The outdoor herbal bath (wood-fire heated, with flowers and relaxing herbs) is available upon prior request. Breakfast and other meals also available upon request."
+        "answer": "Accommodation with Starlink WiFi, 24/7 electricity, low-consumption inverter air conditioning (on solar panels, batteries or town power), personal fans, premium linens and towels, and access to Hangar Café. The outdoor herbal bath (wood-fire heated, with flowers and relaxing herbs) is available upon prior request. Breakfast and other meals also available upon request."
       },
       {
         "question": "Is there cell phone signal?",
@@ -205,7 +209,7 @@
       },
       {
         "question": "What's the best time to visit?",
-        "answer": "Sapzurro is beautiful year-round. December–April is high season (dry weather + Easter week). July–August is also high season. May–June and September–November are quieter with better prices and lush green scenery."
+        "answer": "Sapzurro is beautiful year-round. December to April is drier. May to November brings more rain and lush green scenery. The months with our lowest rates are February, June and October; see the rates table on The Cabin page."
       },
       {
         "question": "Can I work remotely from the cabin?",
@@ -220,13 +224,13 @@
   "booking": {
     "title": "Ready for Your Adventure?",
     "subtitle": "Book your stay at The Captain's Cabin",
-    "description": "Choose your preferred platform or contact us directly for the best rates.",
+    "description": "Choose your preferred platform or contact us directly, with no platform fees.",
     "whatsappText": "Message us on WhatsApp",
     "airbnbText": "Book on Airbnb",
     "bookingText": "Book on Booking.com",
-    "directBookingNote": "Direct booking = Best price",
+    "directBookingNote": "Book direct, no platform fees",
     "cryptoNote": "We accept crypto payments via Solana",
-    "bestRates": "Best rates & instant replies",
+    "bestRates": "Direct contact & quick replies",
     "readReviews": "Read reviews & book securely",
     "flexibleCancellation": "Flexible cancellation options",
     "questionsEmail": "Questions? Email us at"
