@@ -4,7 +4,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Book & Contact Cabaña Sancibrian | Sapzurro, Colombia",
   description:
-    "Reserve Cabaña Sancibrian in Sapzurro by WhatsApp, Airbnb or Booking.com. Best rate guaranteed with direct booking. Fast response in English & Spanish.",
+    "Reserve Cabaña Sancibrian in Sapzurro by WhatsApp, Airbnb or Booking.com. Book direct with no platform fees. Fast response in English & Spanish.",
   keywords: [
     "reservar Cabaña Sancibrian",
     "book Sapzurro Colombia",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Book & Contact Cabaña Sancibrian | Sapzurro, Colombia",
     description:
-      "Reserve via WhatsApp, Airbnb or Booking.com. Best rate with direct booking. Fast response in English & Spanish.",
+      "Reserve via WhatsApp, Airbnb or Booking.com. Book direct with no platform fees. Fast response in English & Spanish.",
     url: `${SITE_CONFIG.url}/contact`,
     images: [
       {

@@ -42,7 +42,7 @@
     "sectionDescription": "Donde las comodidades modernas se encuentran con el paraíso caribeño. Todo lo que necesitas para el retiro perfecto de trabajo remoto.",
     "featured": "Destacado",
     "items": [
-      { "title": "Electricidad 24/7", "description": "Aire acondicionado con electricidad del pueblo. Ventiladores personales cuando operan las baterías BatX. Uno de los pocos en la región sin cortes." },
+      { "title": "Electricidad 24/7", "description": "Aire acondicionado inverter de bajo consumo que funciona con paneles solares, baterías o la energía del pueblo. Uno de los pocos en la región sin cortes." },
       { "title": "Internet Starlink", "description": "Conexión satelital de alta velocidad. Perfecto para nómadas digitales y trabajo remoto." },
       { "title": "A Pasos de Playa Bonita", "description": "A pocos pasos de la playa principal de Sapzurro, en la parte posterior de la orilla. Despierta con el sonido de las olas." },
       { "title": "Bañera Exterior", "description": "Baño de hierbas relajantes y flores calentado a fuego de leña bajo las estrellas — con previa solicitud. Un ritual verdaderamente único." },
@@ -87,37 +87,41 @@
       "Ropa de cama premium y colchones cómodos",
       "Arte y decoración de aviación vintage",
       "Minibar curado a mano",
-      "Aire acondicionado (con electricidad del pueblo)",
-      "Ventiladores personales (con baterías BatX de respaldo)",
+      "Aire acondicionado inverter de bajo consumo (solar, baterías o energía del pueblo)",
+      "Ventiladores personales",
       "Baño de hierbas y flores a fuego de leña (previa solicitud)",
       "Acceso a la playa"
     ],
     "pricing": {
       "title": "Tarifas",
-      "subtitle": "Todas las tarifas son por persona, por noche. Minimo 2 huespedes.",
+      "subtitle": "Todas las tarifas son por persona, por noche.",
       "highSeason": "Temporada Alta",
       "midSeason": "Temporada Media",
       "lowSeason": "Temporada Baja",
-      "highSeasonDates": "Dic · Ene · Feb · Jul · Ago",
-      "midSeasonDates": "Mar · Abr · Nov",
-      "lowSeasonDates": "May · Jun · Sep · Oct",
-      "highSeasonPrice": "$149,900",
-      "midSeasonPrice": "$124,900",
-      "lowSeasonPrice": "$99,900",
+      "highSeasonDates": "Abr · Jul - Ago · Dic - Ene",
+      "midSeasonDates": "Mar · May · Sep · Nov",
+      "lowSeasonDates": "Feb · Jun · Oct",
+      "highSeasonPrice": "$249.900",
+      "midSeasonPrice": "$199.900",
+      "lowSeasonPrice": "$149.900",
       "currency": "COP / persona / noche",
-      "highSeasonUSD": "≈ USD $37",
-      "midSeasonUSD": "≈ USD $31",
-      "lowSeasonUSD": "≈ USD $25",
+      "highSeasonUSD": "≈ USD $73",
+      "midSeasonUSD": "≈ USD $59",
+      "lowSeasonUSD": "≈ USD $44",
+      "highSeasonTerms": "Mín. 2 noches · Mín. 2 huéspedes · Capacidad base 4",
+      "midSeasonTerms": "Mín. 2 noches · Mín. 1 huésped · Capacidad base 4",
+      "lowSeasonTerms": "Mín. 2 noches · Mín. 1 huésped · Capacidad base 4",
+      "extraGuest": "Persona adicional (colchoneta): $75.000 COP / noche",
       "includes": "Cada tarifa incluye:",
       "includesList": [
         "Acceso al Hangar Cafe 24/7",
         "WiFi Starlink",
-        "AC con red · ventiladores con BatX de respaldo",
+        "AC inverter con energía solar, baterías o red · ventiladores",
         "Recogida en el muelle al llegar",
         "Apoyo logistico pre-viaje por WhatsApp"
       ],
-      "note": "Las tarifas pueden variar en Airbnb y Booking.com. Para la mejor tarifa, contactanos directamente.",
-      "bookDirect": "Reserva Directa (Mejor Tarifa)"
+      "note": "En Airbnb los precios son dinámicos y cambian según la fecha y la demanda; en Booking.com también pueden variar. Contáctanos directamente para reservar con estas tarifas.",
+      "bookDirect": "Reserva directa, sin comisiones de plataforma"
     }
   },
   "cafe": {
@@ -197,7 +201,7 @@
       },
       {
         "question": "¿Qué incluye mi estadía?",
-        "answer": "Alojamiento con WiFi Starlink, electricidad 24/7, aire acondicionado (con electricidad del pueblo), ventiladores personales (con baterías de respaldo), ropa de cama y toallas premium, y acceso al Hangar Café. El baño exterior de hierbas y flores (agua calentada a fuego de leña con una infusión de plantas relajantes) está disponible con previa solicitud. Desayuno y otras comidas también disponibles bajo pedido."
+        "answer": "Alojamiento con WiFi Starlink, electricidad 24/7, aire acondicionado inverter de bajo consumo (con paneles solares, baterías o la energía del pueblo), ventiladores personales, ropa de cama y toallas premium, y acceso al Hangar Café. El baño exterior de hierbas y flores (agua calentada a fuego de leña con una infusión de plantas relajantes) está disponible con previa solicitud. Desayuno y otras comidas también disponibles bajo pedido."
       },
       {
         "question": "¿Hay señal de celular?",
@@ -205,7 +209,7 @@
       },
       {
         "question": "¿Cuál es la mejor época para visitar?",
-        "answer": "Sapzurro es hermoso todo el año. Diciembre–abril es temporada alta (clima seco + Semana Santa). Julio–agosto también es temporada alta. Mayo–junio y septiembre–noviembre son más tranquilos, con mejores precios y naturaleza exuberante."
+        "answer": "Sapzurro es hermoso todo el año. De diciembre a abril el clima es más seco. De mayo a noviembre llueve más y la naturaleza está exuberante. Los meses con tarifas más bajas son febrero, junio y octubre; consulta la tabla de tarifas en la página de La Cabaña."
       },
       {
         "question": "¿Puedo trabajar remotamente desde la cabaña?",
@@ -220,13 +224,13 @@
   "booking": {
     "title": "¿Listo para Tu Aventura?",
     "subtitle": "Reserva tu estadía en La Cabaña del Capitán",
-    "description": "Elige tu plataforma preferida o contáctanos directamente para las mejores tarifas.",
+    "description": "Elige tu plataforma preferida o contáctanos directamente, sin comisiones de plataforma.",
     "whatsappText": "Escríbenos por WhatsApp",
     "airbnbText": "Reserva en Airbnb",
     "bookingText": "Reserva en Booking.com",
-    "directBookingNote": "Reserva directa = Mejor precio",
+    "directBookingNote": "Reserva directa, sin comisiones de plataforma",
     "cryptoNote": "Aceptamos pagos con crypto vía Solana",
-    "bestRates": "Mejores tarifas y respuestas instantáneas",
+    "bestRates": "Trato directo y respuestas rápidas",
     "readReviews": "Lee reseñas y reserva con seguridad",
     "flexibleCancellation": "Opciones de cancelación flexibles",
     "questionsEmail": "¿Preguntas? Escríbenos a"
