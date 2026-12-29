@@ -54,6 +54,8 @@ export const HERO_IMAGES = {
 export const FEATURE_HIGHLIGHTS = [true, true, false, true, false, true, false, false];
 
 export const CABIN_IMAGES = [
+  // Signature shot
+  { url: "/images/cabin/cabin-night.jpg", alt: "Cabaña Sancibrian lit up at dusk under a purple sky" },
   // Original professional shots — best quality first
   { url: "/images/cabin/room-1.jpg", alt: "The Captain's Cabin — queen bed with aviation poster and jungle view" },
   { url: "/images/cabin/room-2.jpg", alt: "The Captain's Cabin — vintage propeller, TV and loft" },
@@ -99,7 +101,6 @@ export const CABIN_IMAGES = [
   { url: "/images/cabin/breakfast-5.jpg", alt: "Arepa with scrambled eggs and fruit" },
   // Other
   { url: "/images/cabin/room-7.jpg", alt: "Additional room with loft" },
-  { url: "/images/cabin/cabin-night.jpg", alt: "Cabaña Sancibrian at night" },
 ];
 
 export const CAFE_IMAGES = {
