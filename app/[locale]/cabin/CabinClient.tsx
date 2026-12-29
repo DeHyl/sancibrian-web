@@ -56,6 +56,7 @@ export default function CabinPage() {
               <div className="text-5xl font-display font-bold text-caribe mb-2">
                 {t.capacity}
               </div>
+              <div className="text-oscuro font-medium">{t.capacityNote}</div>
               <div className="text-oscuro font-medium">{t.capacityLabel}</div>
             </div>
             <div className="text-center p-8 bg-white rounded-lg shadow-lg">
