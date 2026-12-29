@@ -60,6 +60,7 @@ export const CABIN_IMAGES = [
   { url: "/images/cabin/room-3.jpg", alt: "The Captain's Cabin — full view with loft and ladder" },
   { url: "/images/cabin/workstation.jpg", alt: "Remote work station — desk and ergonomic chair with garden view" },
   // Exterior originals
+  { url: "/images/cabin/facade-solar.jpg", alt: "Cabaña Sancibrian — solar panels and Starlink antenna on the roof" },
   { url: "/images/cabin/facade-front.jpg", alt: "Cabaña Sancibrian exterior" },
   { url: "/images/cabin/facade-garden.jpg", alt: "Cabaña Sancibrian — garden view" },
   // New interior shots
