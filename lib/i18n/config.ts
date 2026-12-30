@@ -1,4 +1,4 @@
-export const locales = ["en", "es", "fr"] as const;
+export const locales = ["en", "es", "fr", "de"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
@@ -6,6 +6,7 @@ export const localeNames: Record<Locale, string> = {
   en: "English",
   es: "Español",
   fr: "Français",
+  de: "Deutsch",
 };
 
 /** Regional tags for dates, structured data and Open Graph. */
@@ -13,6 +14,7 @@ export const localeTags: Record<Locale, string> = {
   en: "en-US",
   es: "es-CO",
   fr: "fr-FR",
+  de: "de-DE",
 };
 
 /** Picks the text for a locale. TypeScript requires every language to be present. */

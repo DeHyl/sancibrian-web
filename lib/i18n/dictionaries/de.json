@@ -1,0 +1,408 @@
+{
+  "site": {
+    "title": "Cabaña Sancibrian | Premium-Unterkunft in Sapzurro, Kolumbien",
+    "description": "Premium-Unterkunft nur wenige Schritte von der Playa Bonita in Sapzurro, Kolumbien. Starlink-WLAN, Strom rund um die Uhr und Coworking im Hangar Café. Ihre Basis in der Karibik für Remote-Arbeit und Abenteuer."
+  },
+  "nav": {
+    "home": "Startseite",
+    "cabin": "Die Hütte",
+    "cafe": "Hangar Café",
+    "sapzurro": "Sapzurro",
+    "activities": "Aktivitäten",
+    "howToGetHere": "Anreise",
+    "contact": "Kontakt",
+    "blog": "Logbuch",
+    "bookNow": "Buchen",
+    "language": "Sprache"
+  },
+  "hero": {
+    "headlines": [
+      "Abschalten. Oder auch nicht. Sie entscheiden.",
+      "Ihre Oase zwischen zwei Kontinenten.",
+      "Sapzurro, wo die Welt langsamer wird.",
+      "Der entlegenste Winkel Kolumbiens hat Starlink.",
+      "Arbeiten im Paradies. Oder auch nicht. Wir urteilen nicht.",
+      "Dschungel, Meer und 200 Mbit/s. Alles an einem Ort.",
+      "Wo der Dschungel auf die Karibik trifft.",
+      "Weit weg von allem, nah an dem, was zählt.",
+      "Der letzte vernetzte Winkel der Welt."
+    ],
+    "subheadline": "Ihre Oase am Kreuzungspunkt der Kontinente",
+    "description": "Remote-Arbeit und tropisches Paradies in Sapzurro, Kolumbiens verstecktem Juwel.",
+    "cta": "Aufenthalt buchen",
+    "ctaSecondary": "Die Hütte entdecken"
+  },
+  "captainStory": {
+    "title": "Eine Hommage an Kapitän Diego Domínguez Escobar",
+    "subtitle": "Wo Luftfahrtgeschichte auf die Karibik trifft",
+    "story": "Die Cabaña Sancibrian ehrt das Leben und das Vermächtnis von Kapitän Diego Domínguez Escobar, dessen Abenteuer- und Entdeckergeist in jedem Winkel dieses Rückzugsorts weiterlebt, nur wenige Schritte von der Playa Bonita. Von alten Propellern bis zu klassischen Luftfahrtplakaten feiert die Hütte das goldene Zeitalter des Fliegens und bietet zugleich modernen Komfort an einem der unberührtesten Orte Kolumbiens.",
+    "quote": "„Das Flugzeug hat uns das wahre Gesicht der Erde enthüllt. Jahrhundertelang haben uns die Straßen getäuscht.“ Antoine de Saint-Exupéry, Wind, Sand und Sterne"
+  },
+  "features": {
+    "sectionTitle": "Das Sancibrian-Erlebnis",
+    "sectionDescription": "Moderner Komfort mitten in der Karibik. Alles, was Sie für eine gelungene Auszeit mit Remote-Arbeit brauchen.",
+    "featured": "Highlight",
+    "items": [
+      { "title": "Strom rund um die Uhr", "description": "Sparsame Inverter-Klimaanlage, betrieben mit Solarstrom, Batterien oder dem Dorfnetz. Eine der wenigen in der Region ohne Stromausfälle." },
+      { "title": "Starlink-Internet", "description": "Schnelle Satellitenverbindung. Ideal für digitale Nomaden und Remote-Arbeit." },
+      { "title": "Wenige Schritte zur Playa Bonita", "description": "Nur wenige Schritte vom Hauptstrand Sapzurros, etwas zurückversetzt vom Ufer. Wachen Sie mit dem Rauschen der Wellen auf." },
+      { "title": "Bad im Freien", "description": "Ein entspannendes Kräuter- und Blütenbad unter den Sternen, über dem Holzfeuer erwärmt. Auf vorherige Anfrage. Ein wirklich einzigartiges Ritual." },
+      { "title": "Im Zeichen der Luftfahrt", "description": "Vintage-Kunst und -Dekoration zu Ehren des Vermächtnisses von Kapitän Diego." },
+      { "title": "Hangar Café", "description": "Kolumbianischer Kaffee und Coworking direkt auf dem Gelände, rund um die Uhr zugänglich." },
+      { "title": "Netflix + Alexa", "description": "Moderner Komfort in einem abgelegenen Paradies. Unterhaltung, wann immer Sie möchten." },
+      { "title": "Tor zu den San-Blas-Inseln", "description": "Der schnellste Ausgangspunkt zu den San-Blas-Inseln (Guna Yala, Panama). All-inclusive-Expeditionen mit 4 bis 5 Nächten starten direkt in Sancibrian." }
+    ]
+  },
+  "cabin": {
+    "title": "Die Hütte des Kapitäns",
+    "subtitle": "Ihr Zuhause im Paradies",
+    "capacity": "4 Gäste",
+    "capacityNote": "(+2 auf Zusatzmatratzen)",
+    "size": "40 m²",
+    "beds": "2 Queen-Betten",
+    "capacityLabel": "Grundbelegung",
+    "sizeLabel": "Gesamtfläche",
+    "bedsLabel": "Schlafplätze",
+    "bedsNote": "(+2 Zusatzmatratzen)",
+    "whatsIncluded": "Was ist inklusive",
+    "gallery": "Galerie",
+    "goodToKnow": "Gut zu wissen",
+    "notIncludedTitle": "NICHT inklusive:",
+    "notIncluded": [
+      "Mahlzeiten (im Hangar Café erhältlich)",
+      "Transport von/nach Sapzurro (wir helfen gern bei der Organisation)",
+      "Aktivitäten und Touren (vor Ort verfügbar)"
+    ],
+    "houseRulesTitle": "Hausregeln:",
+    "houseRules": [
+      "Check-in: 15:00 Uhr / Check-out: 11:00 Uhr",
+      "Ruhezeiten: 22:00 bis 7:00 Uhr",
+      "Rauchen in der Hütte verboten",
+      "Haustiere nach vorheriger Absprache willkommen",
+      "Bitte verwenden Sie biologisch abbaubare Produkte, um unsere Riffe zu schützen"
+    ],
+    "amenities": [
+      "Außendusche",
+      "Starlink-Satelliteninternet",
+      "Arbeitsplatz mit ergonomischem Stuhl und Gartenblick",
+      "Netflix und Amazon Alexa",
+      "Hochwertige Bettwäsche und bequeme Matratzen",
+      "Vintage-Kunst und -Dekoration aus der Luftfahrt",
+      "Sorgfältig ausgewählte Minibar",
+      "Sparsame Inverter-Klimaanlage (Solarstrom, Batterien oder Dorfnetz)",
+      "Persönliche Ventilatoren",
+      "Kräuter- und Blütenbad über dem Holzfeuer (auf vorherige Anfrage)",
+      "Zugang zum Strand"
+    ],
+    "pricing": {
+      "title": "Preise",
+      "subtitle": "Alle Preise gelten pro Person und Nacht.",
+      "highSeason": "Hochsaison",
+      "midSeason": "Zwischensaison",
+      "lowSeason": "Nebensaison",
+      "highSeasonDates": "Apr. · Juli - Aug. · Dez. - Jan.",
+      "midSeasonDates": "März · Mai · Sept. · Nov.",
+      "lowSeasonDates": "Feb. · Juni · Okt.",
+      "highSeasonPrice": "$249.900",
+      "midSeasonPrice": "$199.900",
+      "lowSeasonPrice": "$149.900",
+      "currency": "COP (kolumbianische Pesos) / Person / Nacht",
+      "highSeasonUSD": "≈ 73 USD",
+      "midSeasonUSD": "≈ 59 USD",
+      "lowSeasonUSD": "≈ 44 USD",
+      "highSeasonTerms": "Mind. 2 Nächte · Mind. 2 Gäste · Grundbelegung 4",
+      "midSeasonTerms": "Mind. 2 Nächte · Mind. 1 Gast · Grundbelegung 4",
+      "lowSeasonTerms": "Mind. 2 Nächte · Mind. 1 Gast · Grundbelegung 4",
+      "extraGuest": "Zusätzliche Person (Zusatzmatratze, max. 2): $75.000 COP / Nacht",
+      "includes": "In jedem Preis enthalten:",
+      "includesList": [
+        "Zugang zum Hangar Café rund um die Uhr",
+        "Starlink-WLAN",
+        "Inverter-Klimaanlage (Solarstrom, Batterien oder Netz) · Ventilatoren",
+        "Abholung am Anleger bei der Ankunft",
+        "Hilfe bei der Reiseplanung vorab per WhatsApp"
+      ],
+      "note": "Auf Airbnb sind die Preise dynamisch und ändern sich je nach Datum und Nachfrage; auch auf Booking.com können sie abweichen. Kontaktieren Sie uns direkt, um zu diesen Preisen zu buchen.",
+      "bookDirect": "Direkt buchen, ohne Plattformgebühren"
+    }
+  },
+  "cafe": {
+    "title": "Hangar Café",
+    "subtitle": "Energie für Ihre Abenteuer",
+    "description": "Erstklassiger kolumbianischer Kaffee, Frühstück und Snacks rund um die Uhr für unsere Gäste. Der ideale Coworking-Ort mit Meerblick.",
+    "open247": "Rund um die Uhr für Gäste geöffnet",
+    "whatWeOffer": "Unser Angebot",
+    "theSpace": "Die Räumlichkeiten",
+    "menuHighlights": "Highlights der Karte",
+    "premiumCoffee": "Erstklassiger Kaffee",
+    "premiumCoffeeDesc": "Cappuccino, Espresso und mehr aus kolumbianischen Bohnen",
+    "freshBreakfast": "Frisches Frühstück",
+    "freshBreakfastDesc": "Obst aus der Region, Eier, Arepas und mehr",
+    "colombianArepas": "Kolumbianische Arepas",
+    "colombianArepasDesc": "Traditionelle Maisfladen mit verschiedenen Füllungen",
+    "tropicalFruits": "Tropische Früchte",
+    "tropicalFruitsDesc": "Frische Früchte der Saison aus der Region",
+    "perfectForRemoteWork": "Ideal für Remote-Arbeit",
+    "workAmenities": "Zum Arbeiten",
+    "comfortFeatures": "Zum Wohlfühlen",
+    "workAmenitiesList": [
+      "Schnelles Starlink-Internet",
+      "Strom rund um die Uhr",
+      "Großzügige Arbeitsflächen",
+      "Terrasse mit Meerblick"
+    ],
+    "comfortFeaturesList": [
+      "Klimaanlage",
+      "Kaffee ohne Limit",
+      "Ruhige Atmosphäre",
+      "Snacks erhältlich"
+    ],
+    "workQuote": "Arbeiten im Paradies, ohne auf gute Verbindung oder Komfort zu verzichten.",
+    "experienceCta": "Lernen Sie das Hangar Café kennen",
+    "experienceCtaDesc": "Kostenloser Zugang für alle Gäste der Hütte. Buchen Sie noch heute Ihren Aufenthalt!",
+    "seeTheCabin": "Die Hütte ansehen",
+    "offerings": [
+      "Cappuccino und Espresso-Getränke",
+      "Frisches Frühstück",
+      "Snacks und Leckereien aus der Region",
+      "Schnelles WLAN",
+      "Bequemer Arbeitsplatz",
+      "Terrasse mit Meerblick"
+    ]
+  },
+  "gallery": {
+    "title": "Ein Blick ins Paradies",
+    "subtitle": "Fotos der Hütte und von Sapzurro"
+  },
+  "lightbox": {
+    "open": "Foto vergrößern",
+    "close": "Schließen",
+    "previous": "Vorheriges Foto",
+    "next": "Nächstes Foto"
+  },
+  "testimonials": {
+    "title": "Das sagen unsere Gäste",
+    "description": "Echte Erfahrungen von Reisenden, die in der Cabaña Sancibrian ihr eigenes Paradies gefunden haben.",
+    "items": [
+      {
+        "name": "Raul",
+        "location": "Kolumbien",
+        "text": "Der Ort ist unglaublich, eine Unterkunft wie diese gibt es in Sapzurro kein zweites Mal. Sehr komfortabel, mit allem, was man braucht, und sehr gutem Service. Sehr zu empfehlen!",
+        "platform": "Booking.com"
+      },
+      {
+        "name": "Montoya",
+        "location": "Mexiko",
+        "text": "Sehr angenehm, komfortabel, ruhig und in ausgezeichneter Lage. Der Herr, der sich um alles kümmert, ist sehr professionell. 100 % zu empfehlen!",
+        "platform": "Booking.com"
+      }
+    ],
+    "via": "über"
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "description": "Alles, was Sie vor Ihrem Abenteuer wissen müssen.",
+    "items": [
+      {
+        "question": "Wie komme ich nach Sapzurro?",
+        "answer": "Am schnellsten geht es mit dem Flugzeug zum Flughafen Acandí (1 Std. ab Medellín) und dann mit dem Boot nach Sapzurro (30 bis 40 Min.). Alternativ fliegen Sie nach Apartadó oder Montería, fahren auf dem Landweg nach Necoclí (2 bis 3 Std.) und nehmen dort das Schnellboot nach Sapzurro (1,5 bis 2 Std.). Wir helfen Ihnen gern, die gesamte Anreise zu organisieren."
+      },
+      {
+        "question": "Was ist in meinem Aufenthalt enthalten?",
+        "answer": "Die Unterkunft mit Starlink-WLAN, Strom rund um die Uhr, sparsamer Inverter-Klimaanlage (Solarstrom, Batterien oder Dorfnetz), persönlichen Ventilatoren, hochwertiger Bettwäsche und Handtüchern sowie Zugang zum Hangar Café. Das Kräuter- und Blütenbad im Freien (über dem Holzfeuer erwärmtes Wasser mit entspannenden Pflanzen) ist auf vorherige Anfrage verfügbar. Frühstück und andere Mahlzeiten gibt es ebenfalls auf Anfrage."
+      },
+      {
+        "question": "Gibt es Handyempfang?",
+        "answer": "Der Empfang ist begrenzt und hängt von Ihrem Anbieter ab. Mit unserem schnellen Starlink-WLAN bleiben Sie trotzdem verbunden."
+      },
+      {
+        "question": "Wann ist die beste Reisezeit?",
+        "answer": "Sapzurro ist das ganze Jahr über schön. Von Dezember bis April ist es trockener. Von Mai bis November regnet es mehr und die Natur ist üppig grün. Am günstigsten sind Februar, Juni und Oktober; die Preisübersicht finden Sie auf der Seite Die Hütte."
+      },
+      {
+        "question": "Kann ich in der Hütte remote arbeiten?",
+        "answer": "Auf jeden Fall! Wir sind auf digitale Nomaden eingestellt: Starlink-Internet, Strom rund um die Uhr, ein Arbeitsplatz mit ergonomischem Stuhl und der Coworking-Bereich im Hangar Café."
+      },
+      {
+        "question": "Ist Sapzurro sicher?",
+        "answer": "Sehr sicher! Es ist ein kleines Fischerdorf mit einer freundlichen Gemeinschaft. Das größte Risiko: sich in den Ort zu verlieben und nie wieder weg zu wollen!"
+      }
+    ]
+  },
+  "booking": {
+    "title": "Bereit für Ihr Abenteuer?",
+    "subtitle": "Buchen Sie Ihren Aufenthalt in der Hütte des Kapitäns",
+    "description": "Wählen Sie Ihre bevorzugte Plattform oder kontaktieren Sie uns direkt, ohne Plattformgebühren.",
+    "whatsappText": "Schreiben Sie uns per WhatsApp",
+    "airbnbText": "Auf Airbnb buchen",
+    "bookingText": "Auf Booking.com buchen",
+    "directBookingNote": "Direkt buchen, ohne Plattformgebühren",
+    "cryptoNote": "Wir akzeptieren Krypto-Zahlungen über Solana",
+    "bestRates": "Direkter Kontakt und schnelle Antworten",
+    "readReviews": "Bewertungen lesen und sicher buchen",
+    "flexibleCancellation": "Flexible Stornierungsoptionen",
+    "questionsEmail": "Fragen? Schreiben Sie uns an"
+  },
+  "sapzurro": {
+    "title": "Sapzurro: das bestgehütete Geheimnis der Karibik",
+    "subtitle": "Am Kreuzungspunkt der Kontinente",
+    "description": "Im Herzen des kolumbianischen Darién liegt Sapzurro, ein kleines Fischerdorf, in dem der Dschungel auf das Meer trifft. Dieses Paradies ist nur mit dem Boot erreichbar und bietet die Chance, völlig abzuschalten.",
+    "highlights": [
+      "La Miel: Strand in Panama, 20 Minuten zu Fuß",
+      "Capurganá: Nachbarort mit mehr Angeboten",
+      "Einzigartige Artenvielfalt des Darién",
+      "Kristallklares Wasser, ideal zum Schnorcheln",
+      "Schnellster Ausgangspunkt zu den San-Blas-Inseln (Panama)"
+    ],
+    "strategicLocation": "Sancibrian ist Ihr schnellstes Tor zu den San-Blas-Inseln (Guna Yala, Panama). Begleiten Sie uns auf All-inclusive-Expeditionen mit 4 bis 5 Nächten mit Akuatours: Sie starten direkt in Sapzurro, übernachten auf 5 unberührten Privatinseln und kehren zur kolumbianischen Gastfreundschaft zurück. Einfacher kommt man nicht ins Paradies.",
+    "safeHarbor": "Sicherer Hafen",
+    "starlinkWifi": "Starlink-WLAN",
+    "immigrationAvailable": "Einreisebehörde vor Ort"
+  },
+  "activities": {
+    "heroTitle": "Das Abenteuer wartet",
+    "heroSubtitle": "Aktivitäten in Sapzurro",
+    "intro": "Von Expeditionen zu den San-Blas-Inseln über Dschungelwanderungen bis zum Schnorcheln an Korallenriffen: Sapzurro ist Ihr Tor zu Abenteuern, die Sie nirgendwo sonst finden.",
+    "signatureTitle": "Besondere Erlebnisse",
+    "signatureLabel": "Besonderes Erlebnis",
+    "featuredLabel": "Highlight",
+    "items": [
+      { "title": "Expedition zu den San-Blas-Inseln", "description": "Die schnellste Route zu den San-Blas-Inseln (Guna Yala, Panama) beginnt genau hier. All-inclusive-Paket mit 4 bis 5 Nächten mit Akuatours: 2 Nächte in Sapzurro + 2 bis 3 Nächte auf 5 Privatinseln. Einreiseformalitäten, Transfers, Unterkunft und Mahlzeiten inklusive. Wir organisieren alles." },
+      { "title": "Schnorcheln und Tauchen am Cabo Tiburón", "description": "Entdecken Sie die lebendigen Korallenriffe am Cabo Tiburón, dem ersten Strand des südamerikanischen Kontinents. Kristallklares Karibikwasser und eine beeindruckende Unterwasserwelt." },
+      { "title": "Wanderung nach La Miel", "description": "Ein 20-minütiger Dschungelpfad führt zu einem unberührten Strand in Panama. Nehmen Sie Ihren Reisepass oder Ausweis mit, um sich am Grenzposten zu registrieren." },
+      { "title": "Kajak oder Bootsfahrt in der Bucht", "description": "Paddeln Sie die Küste entlang und entdecken Sie versteckte Buchten im türkisfarbenen Wasser der Karibik." },
+      { "title": "Vogelbeobachtung", "description": "Beobachten Sie exotische Arten (Tukane, Papageien und endemische Vögel) in der reichen Artenvielfalt des Darién." },
+      { "title": "Traditionelles Fischen", "description": "Versuchen Sie Ihr Glück mit den Fischern des Dorfes in den Gewässern der Karibik." },
+      { "title": "Wanderung nach Capurganá", "description": "Folgen Sie dem Dschungelpfad, der Sapzurro mit dem malerischen Dorf Capurganá verbindet (ca. 2 Stunden zu Fuß). Dichter Tropenwald, Ausblicke auf die Küste und Abenteuer pur." },
+      { "title": "Lokale Küche", "description": "Genießen Sie frische Meeresfrüchte in der Cabaña Cangrejales und den Restaurants im Ort. Von der Cazuela de Mariscos (Meeresfrüchte-Eintopf) bis zum ganzen Fisch vom Grill: die Aromen der Darién-Küste." },
+      { "title": "Capurganá, Playa Soledad und El Aguacate", "description": "Bootstour ab Sapzurro: erster Halt in Capurganá, danach Playa Soledad und El Aguacate. Lokales Essen vor Ort inklusive. Ein ganzer Tag an den Stränden des Darién, Bootstransport inbegriffen." },
+      { "title": "Einfach entspannen", "description": "Hängematte, Buch und das Rauschen der Wellen. Pures Glück." }
+    ],
+    "startAdventure": "Starten Sie Ihr Abenteuer",
+    "startAdventureDesc": "Wir helfen Ihnen gern, Aktivitäten, Touren und lokale Guides zu organisieren.",
+    "bookYourStay": "Aufenthalt buchen",
+    "seeTheCabin": "Die Hütte ansehen"
+  },
+  "howToGetHere": {
+    "title": "Ihre Reise ins Paradies",
+    "subtitle": "Alle Wege (und Boote) führen nach Sapzurro",
+    "intro": "Sapzurro ist nur mit dem Boot erreichbar und deshalb ein echtes verstecktes Paradies. Die Reise ist Teil des Abenteuers! Wir helfen Ihnen gern, die Anreise von jedem Ausgangspunkt aus zu organisieren.",
+    "routesTitle": "Routen nach Sapzurro",
+    "from": "Ab",
+    "note": "Hinweis:",
+    "routes": [
+      {
+        "from": "Medellín (über Apartadó)",
+        "steps": ["Flug nach Apartadó (45 Min.) oder Bus (8 Std.)", "Sammeltaxi nach Turbo (1,5 Std.) oder Necoclí (2,5 Std.)", "Schnellboot nach Sapzurro (1,5 bis 2 Std.)"],
+        "duration": "Insgesamt ca. 5 bis 6 Stunden (mit dem Flugzeug)"
+      },
+      {
+        "from": "Medellín → Capurganá, Direktflug (Clic Air)",
+        "steps": ["Direktflug Medellín (Olaya Herrera) → Capurganá, Las Brujas (50 bis 55 Min.) mit Clic Air", "Boot Capurganá → Sapzurro (15 Min.)"],
+        "duration": "Insgesamt ca. 1,5 Stunden",
+        "note": "Seit November 2025: die direkteste Route. Tickets über clic-air.com oder autorisierte Reisebüros. Abflug ab Olaya Herrera, ohne Umweg über Rionegro."
+      },
+      {
+        "from": "Medellín (über Acandí)",
+        "steps": ["Flug zum Flughafen Acandí (1 Std.) mit Satena, SEARCA* oder Moon Flights", "Taxi/Motorradtaxi zum Anleger von Capurganá (15 Min.)", "Boot Capurganá → Sapzurro (15 Min.)"],
+        "duration": "Insgesamt ca. 2,5 Stunden",
+        "note": "Die häufigste Route. *SEARCA betreibt die Flugzeuge, die Tickets gibt es aber bei Nautilos oder San Germán Express (kein Direktverkauf). Bestätigen Sie Ihren Flug 24 Std. vorher."
+      },
+      {
+        "from": "Bogotá",
+        "steps": ["Flug nach Montería oder Apartadó (1,5 Std.)", "Landtransport nach Turbo (1,5 bis 2 Std.) oder Necoclí (2 bis 3 Std.)", "Schnellboot nach Sapzurro (1,5 bis 2 Std.)"],
+        "duration": "Insgesamt ca. 6 bis 7 Stunden"
+      },
+      {
+        "from": "Cartagena",
+        "steps": ["Bus nach Montería (6 Std.) oder Flug (45 Min.)", "Transport nach Turbo (2 Std.) oder Necoclí (3 Std.)", "Boot nach Sapzurro (1,5 bis 2 Std.)"],
+        "duration": "Unterschiedlich"
+      },
+      {
+        "from": "Necoclí / Turbo",
+        "steps": ["Zum Anleger in Necoclí oder Turbo", "Boot von el Caribe SAS: Necoclí → Capurganá → Sapzurro (1,5 bis 2 Std.)", "Tägliche Abfahrten am Morgen (gegen 8:00 Uhr)"],
+        "duration": "Ca. 1,5 bis 2 Stunden",
+        "note": "Hauptanbieter: el Caribe SAS. Route Necoclí → Capurganá → Sapzurro. Seien Sie 30 Min. vorher am Anleger: In der Hochsaison sind die Plätze schnell ausverkauft."
+      },
+      {
+        "from": "San-Blas-Inseln (Panama)",
+        "steps": ["Segeln Sie an der Küste entlang nach Süden", "Einreiseformalitäten in Puerto Obaldía erledigen", "Kurzer Törn nach Sapzurro"],
+        "duration": "Je nach Wind",
+        "note": "Beliebter Zwischenstopp für Segler auf dem Weg nach Cartagena"
+      }
+    ],
+    "travelTipsTitle": "Wichtige Reisetipps",
+    "tips": [
+      "Die Boote fahren vor allem morgens (6 bis 8 Uhr)",
+      "Bringen Sie Bargeld mit: In Capurganá gibt es einen Geldautomaten, aber er funktioniert nicht immer",
+      "Reisen Sie mit leichtem Gepäck: Auf den Booten gelten Gepäckgrenzen",
+      "Verwenden Sie biologisch abbaubare Sonnencreme, um unsere Riffe zu schützen",
+      "Ausflug nach La Miel (Panama): Nehmen Sie Ihren Reisepass oder Ausweis mit"
+    ],
+    "mapTitle": "Wo liegt Sapzurro?",
+    "mapDescription": "In der Region Darién in Kolumbien, direkt an der Grenze zu Panama. Sapzurro liegt dort, wo der Dschungel auf das Karibische Meer trifft.",
+    "walkToPanama": "zu Fuß nach Panama",
+    "boatToCapurgana": "mit dem Boot nach Capurganá",
+    "boatFromNecoclí": "mit dem Boot ab Necoclí",
+    "needHelp": "Brauchen Sie Hilfe bei der Reiseplanung?",
+    "needHelpDesc": "Wir helfen Ihnen gern, Ihre gesamte Reise von Tür zu Tür zu organisieren, mit persönlicher Beratung und Transportplanung.",
+    "whatsappHelp": "Schreiben Sie uns per WhatsApp",
+    "emailUs": "E-Mail senden",
+    "responseTime": "Antwort innerhalb von 24 Stunden • Wir sprechen Englisch und Spanisch"
+  },
+  "contact": {
+    "heroTitle": "Kontakt",
+    "heroSubtitle": "Wir helfen Ihnen gern, Ihre perfekte Auszeit zu planen",
+    "waysToReachUs": "So erreichen Sie uns",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "Die schnellste Antwort. Schreiben Sie uns jederzeit!",
+    "emailTitle": "E-Mail",
+    "emailDesc": "Für ausführliche Anfragen und Fragen",
+    "instagramTitle": "Instagram",
+    "instagramDesc": "Sehen Sie unsere neuesten Fotos und Storys",
+    "beforeContact": "Bevor Sie uns kontaktieren",
+    "whatInfoTitle": "Welche Angaben gehören in meine Anfrage?",
+    "whatInfoItems": [
+      "An- und Abreisedatum",
+      "Anzahl der Gäste",
+      "Besondere Wünsche oder Fragen",
+      "Ihr bevorzugter Kontaktweg"
+    ],
+    "responseTitle": "Wie schnell antworten Sie?",
+    "responseText": "WhatsApp-Nachrichten beantworten wir während der Geschäftszeiten in der Regel innerhalb von 2 bis 4 Stunden, E-Mails innerhalb von 24 Stunden. Wir sprechen fließend Englisch und Spanisch.",
+    "cancellationTitle": "Wie kann ich stornieren?",
+    "cancellationText": "Kostenlose Stornierung bis 7 Tage vor dem Check-in. Auf Airbnb und Booking.com können andere Bedingungen gelten. Kontaktieren Sie uns direkt für die flexibelsten Tarife.",
+    "readyToBook": "Bereit zu buchen?",
+    "whatsappMessage": "Hallo! Ich würde gern mehr über Verfügbarkeit und Preise der Cabaña Sancibrian erfahren."
+  },
+  "footer": {
+    "tagline": "Ihre Oase am Kreuzungspunkt der Kontinente. Premium-Unterkunft nur wenige Schritte von der Playa Bonita in Sapzurro, Kolumbien.",
+    "quickLinks": "Schnellzugriff",
+    "contact": "Kontakt",
+    "bookYourStay": "Aufenthalt buchen",
+    "whatsappDirect": "WhatsApp direkt",
+    "allRightsReserved": "Alle Rechte vorbehalten.",
+    "inLovingMemory": "In liebevoller Erinnerung an Kapitän Diego Domínguez Escobar"
+  },
+  "instagram": {
+    "title": "Folgen Sie unseren Abenteuern",
+    "subtitle": "Folgen Sie uns auf Instagram für tägliche Eindrücke aus dem Paradies",
+    "followUs": "@SancibrianSapzurro folgen"
+  },
+  "whatsapp": {
+    "tooltip": "Chatten Sie mit uns!",
+    "ariaLabel": "Kontaktieren Sie uns per WhatsApp"
+  },
+  "blog": {
+    "title": "Das Logbuch des Kapitäns",
+    "description": "Geschichten, Reiseführer und Erzählungen von der kolumbianischen Karibikküste.",
+    "readMore": "Weiterlesen",
+    "noPosts": "Noch keine Geschichten. Schauen Sie bald wieder vorbei!",
+    "minRead": "Min. Lesezeit",
+    "backToList": "Zurück zu allen Geschichten",
+    "otherLanguage": "Artikel auf Englisch"
+  },
+  "common": {
+    "backToHome": "Zurück zur Startseite"
+  }
+}

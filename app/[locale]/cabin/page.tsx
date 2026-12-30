@@ -16,12 +16,14 @@ export async function generateMetadata({
     en: `${dict.cabin.title} — Suite Steps from Playa Bonita, Sapzurro | Cabaña Sancibrian`,
     es: `${dict.cabin.title} — Suite a Pasos de Playa Bonita, Sapzurro | Cabaña Sancibrian`,
     fr: `${dict.cabin.title} : suite à quelques pas de Playa Bonita, Sapzurro | Cabaña Sancibrian`,
+    de: `${dict.cabin.title}: Suite nahe der Playa Bonita, Sapzurro | Cabaña Sancibrian`,
   });
 
   const description = pick(locale, {
     en: "40m² suite steps from Playa Bonita in Sapzurro, Colombia. Starlink WiFi, 24/7 electricity, outdoor herbal bathtub, Netflix and Alexa.",
     es: "Suite de 40m² a pocos pasos de Playa Bonita en Sapzurro, Colombia. WiFi Starlink, electricidad 24/7, bañera exterior de hierbas, Netflix y Alexa.",
     fr: "Suite de 40 m² à quelques pas de Playa Bonita, à Sapzurro, en Colombie. WiFi Starlink, électricité 24h/24, bain extérieur aux herbes, Netflix et Alexa.",
+    de: "40 m² große Suite, wenige Schritte von der Playa Bonita in Sapzurro, Kolumbien. Starlink-WLAN, Strom rund um die Uhr, Kräuterbad im Freien, Netflix und Alexa.",
   });
 
   return {

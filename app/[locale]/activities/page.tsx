@@ -16,6 +16,7 @@ export async function generateMetadata({
     en: "Things to Do in Sapzurro — Activities & Adventures | Cabaña Sancibrian",
     es: "Qué Hacer en Sapzurro — Actividades y Aventuras | Cabaña Sancibrian",
     fr: "Que faire à Sapzurro : activités et aventures | Cabaña Sancibrian",
+    de: "Aktivitäten in Sapzurro: Touren und Abenteuer | Cabaña Sancibrian",
   });
 
   const description = dict.activities.intro;

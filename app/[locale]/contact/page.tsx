@@ -16,12 +16,14 @@ export async function generateMetadata({
     en: "Book Your Stay & Contact Us | Cabaña Sancibrian Sapzurro",
     es: "Reserva y Contáctanos | Cabaña Sancibrian Sapzurro",
     fr: "Réserver et nous contacter | Cabaña Sancibrian Sapzurro",
+    de: "Buchen und Kontakt | Cabaña Sancibrian Sapzurro",
   });
 
   const description = pick(locale, {
     en: "Contact us via WhatsApp, email, Airbnb or Booking.com. We respond fast and help you plan your perfect stay in Sapzurro, Colombia.",
     es: "Contáctanos por WhatsApp, email, Airbnb o Booking.com. Respondemos rápido y te ayudamos a planear tu estadía perfecta en Sapzurro, Colombia.",
     fr: "Contactez-nous par WhatsApp, e-mail, Airbnb ou Booking.com. Nous répondons vite et vous aidons à préparer votre séjour à Sapzurro, en Colombie.",
+    de: "Kontaktieren Sie uns per WhatsApp, E-Mail, Airbnb oder Booking.com. Wir antworten schnell und helfen Ihnen, Ihren Aufenthalt in Sapzurro, Kolumbien, zu planen.",
   });
 
   return {

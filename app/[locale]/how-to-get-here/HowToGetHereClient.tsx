@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CONTACT } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { pick } from "@/lib/i18n/config";
 
 export default function HowToGetHerePage() {
   const { dict, locale } = useDictionary();
@@ -185,7 +186,7 @@ export default function HowToGetHerePage() {
                 <p className="text-oscuro">{t.boatToCapurgana}</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow">
-                <div className="text-3xl font-bold text-caribe mb-2">{locale === "fr" ? "1 h 30" : "1.5 hrs"}</div>
+                <div className="text-3xl font-bold text-caribe mb-2">{pick(locale, { en: "1.5 hrs", es: "1.5 hrs", fr: "1 h 30", de: "1,5 Std." })}</div>
                 <p className="text-oscuro">{t.boatFromNecoclí}</p>
               </div>
             </div>

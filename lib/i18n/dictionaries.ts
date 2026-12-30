@@ -5,6 +5,7 @@ const dictionaries: Record<Locale, () => Promise<any>> = {
   en: () => import("./dictionaries/en.json").then((m) => m.default),
   es: () => import("./dictionaries/es.json").then((m) => m.default),
   fr: () => import("./dictionaries/fr.json").then((m) => m.default),
+  de: () => import("./dictionaries/de.json").then((m) => m.default),
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

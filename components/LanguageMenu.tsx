@@ -6,13 +6,16 @@ import { usePathname } from "next/navigation";
 import { localeNames, locales, type Locale } from "@/lib/i18n/config";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
 
-/** Same page in another language. French has no articles yet, so posts go to the blog list. */
+/** Languages with translated articles. In the others, a post links to the blog list. */
+const BLOG_LOCALES: readonly Locale[] = ["en", "es"];
+
+/** Same page in another language. */
 function useLocalePath() {
   const { locale } = useDictionary();
   const pathname = usePathname();
   return (target: Locale) => {
     const path = pathname.replace(new RegExp(`^/${locale}(?=/|$)`), "");
-    return `/${target}${target === "fr" && path.startsWith("/blog/") ? "/blog" : path}`;
+    return `/${target}${!BLOG_LOCALES.includes(target) && path.startsWith("/blog/") ? "/blog" : path}`;
   };
 }
 
