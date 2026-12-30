@@ -11,13 +11,13 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <CaptainStory />
       <Features />
       <Gallery />
       <Testimonials />
       <InstagramFeed />
       <FAQ />
       <BookingCTA />
+      <CaptainStory />
     </>
   );
 }

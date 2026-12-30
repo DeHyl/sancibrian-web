@@ -56,6 +56,7 @@ export const FEATURE_HIGHLIGHTS = [true, true, false, true, false, true, false, 
 export const CABIN_IMAGES = [
   // Signature shot
   { url: "/images/cabin/cabin-night.jpg", alt: "Cabaña Sancibrian lit up at dusk under a purple sky" },
+  { url: "/images/cabin/facade-golden-hour.jpg", alt: "Cabaña Sancibrian at golden hour, with deck, solar panels and Starlink antenna" },
   // Original professional shots — best quality first
   { url: "/images/cabin/room-1.jpg", alt: "The Captain's Cabin — queen bed with aviation poster and jungle view" },
   { url: "/images/cabin/room-2.jpg", alt: "The Captain's Cabin — vintage propeller, TV and loft" },
@@ -115,7 +116,7 @@ export const CAFE_IMAGES = {
 
 export const GALLERY_IMAGES = [
   { url: "/images/sapzurro/beach-2.jpg", alt: "Playa Bonita, Sapzurro" },
-  { url: "/images/cabin/facade-sunset.jpg", alt: "Cabaña Sancibrian at golden hour" },
+  { url: "/images/cabin/facade-golden-hour.jpg", alt: "Cabaña Sancibrian at golden hour, with deck, solar panels and Starlink antenna" },
   { url: "/images/sapzurro/aerial-border.jpg", alt: "Sapzurro from above — Colombia-Panama border" },
   { url: "/images/cabin/room-1.jpg", alt: "The Captain's Cabin — aviation-themed bedroom" },
   { url: "/images/sapzurro/bay-golden-hour.jpg", alt: "Golden hour over the bay, Sapzurro" },
