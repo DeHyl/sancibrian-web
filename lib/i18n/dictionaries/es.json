@@ -12,7 +12,8 @@
     "howToGetHere": "Cómo Llegar",
     "contact": "Contacto",
     "blog": "Bitácora",
-    "bookNow": "Reservar"
+    "bookNow": "Reservar",
+    "language": "Idioma"
   },
   "hero": {
     "headlines": [
@@ -263,6 +264,8 @@
     "heroSubtitle": "Qué Hacer en Sapzurro",
     "intro": "Desde expediciones a las Islas de San Blas hasta caminatas por la selva y snorkeling en arrecifes de coral, Sapzurro es tu puerta a aventuras que no encontrarás en ningún otro lugar.",
     "signatureTitle": "Experiencias Destacadas",
+    "signatureLabel": "Experiencia destacada",
+    "featuredLabel": "Destacado",
     "items": [
       { "title": "Expedición a las Islas de San Blas", "description": "La ruta más rápida a las Islas de San Blas (Guna Yala, Panamá) comienza aquí mismo. Paquete todo incluido de 4–5 noches con Akuatours: 2 noches en Sapzurro + 2–3 noches en 5 islas privadas. Migración, traslados, hospedaje y comidas incluidos. Nosotros coordinamos todo." },
       { "title": "Snorkeling y Buceo en Cabo Tiburón", "description": "Explora arrecifes de coral vibrantes en Cabo Tiburón — la primera playa del continente sudamericano. Aguas cristalinas del Caribe con una vida marina impresionante." },
@@ -396,7 +399,8 @@
     "readMore": "Leer Más",
     "noPosts": "Aún no hay historias. ¡Vuelve pronto!",
     "minRead": "min de lectura",
-    "backToList": "Volver a todas las historias"
+    "backToList": "Volver a todas las historias",
+    "otherLanguage": "Artículo en inglés"
   },
   "common": {
     "backToHome": "Volver al Inicio"

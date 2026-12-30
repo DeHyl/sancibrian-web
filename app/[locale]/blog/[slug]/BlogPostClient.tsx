@@ -8,6 +8,7 @@ import { serialize } from "next-mdx-remote/serialize";
 import { useEffect, useState } from "react";
 import remarkGfm from "remark-gfm";
 import type { BlogPost } from "@/lib/blog";
+import { localeTags, pick } from "@/lib/i18n/config";
 
 const mdxComponents = {
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
@@ -180,7 +181,7 @@ export default function BlogPostClient({
             <span>·</span>
             <time dateTime={post.date}>
               {new Date(post.date).toLocaleDateString(
-                locale === "es" ? "es-CO" : "en-US",
+                pick(locale, localeTags),
                 { year: "numeric", month: "long", day: "numeric" }
               )}
             </time>

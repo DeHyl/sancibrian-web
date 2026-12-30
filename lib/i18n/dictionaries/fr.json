@@ -1,0 +1,408 @@
+{
+  "site": {
+    "title": "Cabaña Sancibrian | Hébergement haut de gamme à Sapzurro, Colombie",
+    "description": "Hébergement haut de gamme à quelques pas de Playa Bonita, à Sapzurro, en Colombie. WiFi Starlink, électricité 24h/24 et coworking au Hangar Café. Votre point de chute caribéen pour télétravailler ou partir à l'aventure."
+  },
+  "nav": {
+    "home": "Accueil",
+    "cabin": "La Cabane",
+    "cafe": "Hangar Café",
+    "sapzurro": "Sapzurro",
+    "activities": "Activités",
+    "howToGetHere": "Comment venir",
+    "contact": "Contact",
+    "blog": "Journal de bord",
+    "bookNow": "Réserver",
+    "language": "Langue"
+  },
+  "hero": {
+    "headlines": [
+      "Déconnectez. Ou pas. C'est vous qui voyez.",
+      "Votre oasis entre deux continents.",
+      "Sapzurro, là où le monde ralentit.",
+      "Le coin le plus reculé de Colombie a Starlink.",
+      "Travaillez au paradis. Ou pas. On ne juge pas.",
+      "La jungle, la mer et 200 Mbit/s. Au même endroit.",
+      "Là où la jungle rencontre les Caraïbes.",
+      "Loin de tout, près de l'essentiel.",
+      "Le dernier coin connecté du monde."
+    ],
+    "subheadline": "Votre oasis au carrefour des continents",
+    "description": "Télétravail et paradis tropical réunis à Sapzurro, le joyau caché de la Colombie.",
+    "cta": "Réservez votre séjour",
+    "ctaSecondary": "Découvrir la cabane"
+  },
+  "captainStory": {
+    "title": "Hommage au Capitaine Diego Domínguez Escobar",
+    "subtitle": "Quand l'histoire de l'aviation rencontre les Caraïbes",
+    "story": "La Cabaña Sancibrian rend hommage à la vie et à l'héritage du Capitaine Diego Domínguez Escobar, dont l'esprit d'aventure et d'exploration habite chaque recoin de ce refuge, à quelques pas de Playa Bonita. Des hélices anciennes aux affiches d'aviation, la cabane célèbre l'âge d'or du vol tout en offrant le confort moderne dans l'un des lieux les plus préservés de Colombie.",
+    "quote": ""
+  },
+  "features": {
+    "sectionTitle": "L'expérience Sancibrian",
+    "sectionDescription": "Le confort moderne au cœur des Caraïbes. Tout ce qu'il faut pour une parenthèse de télétravail réussie.",
+    "featured": "À la une",
+    "items": [
+      { "title": "Électricité 24h/24", "description": "Climatisation inverter à faible consommation, alimentée par les panneaux solaires, les batteries ou le réseau du village. L'une des rares de la région sans coupures." },
+      { "title": "Internet Starlink", "description": "Connexion satellite haut débit. Idéale pour les nomades numériques et le télétravail." },
+      { "title": "À quelques pas de Playa Bonita", "description": "À quelques pas de la plage principale de Sapzurro, juste en retrait du rivage. Réveillez-vous au son des vagues." },
+      { "title": "Bain extérieur", "description": "Un bain d'herbes apaisantes et de fleurs, chauffé au feu de bois, sous les étoiles. Sur demande préalable. Un rituel vraiment unique." },
+      { "title": "Esprit aviation", "description": "Art et décoration vintage en hommage à l'héritage du Capitaine Diego." },
+      { "title": "Hangar Café", "description": "Café colombien et espace de coworking sur place, accessibles 24h/24." },
+      { "title": "Netflix + Alexa", "description": "Le confort moderne dans un paradis isolé. Du divertissement quand vous en avez envie." },
+      { "title": "Porte d'entrée vers San Blas", "description": "Le point de départ le plus rapide vers les îles San Blas (Guna Yala, Panama). Des expéditions tout compris de 4 à 5 nuits partent directement de Sancibrian." }
+    ]
+  },
+  "cabin": {
+    "title": "La Cabane du Capitaine",
+    "subtitle": "Votre maison au paradis",
+    "capacity": "4 personnes",
+    "capacityNote": "(+2 sur matelas d'appoint)",
+    "size": "40 m²",
+    "beds": "2 lits Queen",
+    "capacityLabel": "Capacité de base",
+    "sizeLabel": "Surface totale",
+    "bedsLabel": "Couchages",
+    "bedsNote": "(+2 matelas d'appoint)",
+    "whatsIncluded": "Ce qui est inclus",
+    "gallery": "Galerie",
+    "goodToKnow": "Bon à savoir",
+    "notIncludedTitle": "Ce qui n'est PAS inclus :",
+    "notIncluded": [
+      "Les repas (en vente au Hangar Café)",
+      "Le transport depuis/vers Sapzurro (nous pouvons aider à l'organiser)",
+      "Les activités et excursions (disponibles sur place)"
+    ],
+    "houseRulesTitle": "Règles de la maison :",
+    "houseRules": [
+      "Arrivée : 15h00 / Départ : 11h00",
+      "Heures calmes : de 22h00 à 7h00",
+      "Interdiction de fumer dans la cabane",
+      "Animaux bienvenus avec accord préalable",
+      "Merci d'utiliser des produits biodégradables pour protéger nos récifs"
+    ],
+    "amenities": [
+      "Douche extérieure",
+      "Internet par satellite Starlink",
+      "Poste de travail avec chaise ergonomique et vue sur le jardin",
+      "Netflix et Amazon Alexa",
+      "Linge de lit haut de gamme et matelas confortables",
+      "Art et décoration d'aviation vintage",
+      "Minibar soigneusement sélectionné",
+      "Climatisation inverter à faible consommation (solaire, batteries ou réseau du village)",
+      "Ventilateurs individuels",
+      "Bain d'herbes et de fleurs au feu de bois (sur demande préalable)",
+      "Accès à la plage"
+    ],
+    "pricing": {
+      "title": "Tarifs",
+      "subtitle": "Tous les tarifs s'entendent par personne et par nuit.",
+      "highSeason": "Haute saison",
+      "midSeason": "Moyenne saison",
+      "lowSeason": "Basse saison",
+      "highSeasonDates": "Avr · Juil - Août · Déc - Janv",
+      "midSeasonDates": "Mars · Mai · Sept · Nov",
+      "lowSeasonDates": "Févr · Juin · Oct",
+      "highSeasonPrice": "$249 900",
+      "midSeasonPrice": "$199 900",
+      "lowSeasonPrice": "$149 900",
+      "currency": "COP (pesos colombiens) / personne / nuit",
+      "highSeasonUSD": "≈ 73 USD",
+      "midSeasonUSD": "≈ 59 USD",
+      "lowSeasonUSD": "≈ 44 USD",
+      "highSeasonTerms": "Min. 2 nuits · Min. 2 personnes · Capacité de base 4",
+      "midSeasonTerms": "Min. 2 nuits · Min. 1 personne · Capacité de base 4",
+      "lowSeasonTerms": "Min. 2 nuits · Min. 1 personne · Capacité de base 4",
+      "extraGuest": "Personne supplémentaire (matelas d'appoint, max. 2) : $75 000 COP / nuit",
+      "includes": "Chaque tarif comprend :",
+      "includesList": [
+        "Accès au Hangar Café 24h/24",
+        "WiFi Starlink",
+        "Climatisation inverter (solaire, batteries ou réseau) · ventilateurs",
+        "Accueil au ponton à votre arrivée",
+        "Aide logistique avant le voyage par WhatsApp"
+      ],
+      "note": "Sur Airbnb, les prix sont dynamiques et changent selon les dates et la demande ; ils peuvent aussi varier sur Booking.com. Contactez-nous directement pour réserver à ces tarifs.",
+      "bookDirect": "Réservation directe, sans frais de plateforme"
+    }
+  },
+  "cafe": {
+    "title": "Hangar Café",
+    "subtitle": "Le plein d'énergie pour vos aventures",
+    "description": "Café colombien d'exception, petit-déjeuner et en-cas disponibles 24h/24 pour nos hôtes. L'espace de coworking idéal, avec vue sur la mer.",
+    "open247": "Ouvert 24h/24 pour nos hôtes",
+    "whatWeOffer": "Ce que nous proposons",
+    "theSpace": "L'espace",
+    "menuHighlights": "À la carte",
+    "premiumCoffee": "Café d'exception",
+    "premiumCoffeeDesc": "Cappuccino, espresso et plus encore, à base de grains colombiens",
+    "freshBreakfast": "Petit-déjeuner frais",
+    "freshBreakfastDesc": "Fruits locaux, œufs, arepas et plus encore",
+    "colombianArepas": "Arepas colombiennes",
+    "colombianArepasDesc": "Galettes de maïs traditionnelles aux garnitures variées",
+    "tropicalFruits": "Fruits tropicaux",
+    "tropicalFruitsDesc": "Fruits frais de saison de la région",
+    "perfectForRemoteWork": "Idéal pour le télétravail",
+    "workAmenities": "Pour travailler",
+    "comfortFeatures": "Pour votre confort",
+    "workAmenitiesList": [
+      "Internet haut débit Starlink",
+      "Électricité 24h/24",
+      "Grand espace de travail",
+      "Terrasse avec vue sur la mer"
+    ],
+    "comfortFeaturesList": [
+      "Climatisation",
+      "Café à volonté",
+      "Ambiance calme",
+      "En-cas disponibles"
+    ],
+    "workQuote": "Travaillez au paradis sans renoncer ni à la connexion ni au confort.",
+    "experienceCta": "Découvrez le Hangar Café",
+    "experienceCtaDesc": "Accès gratuit pour tous les hôtes de la cabane. Réservez votre séjour dès aujourd'hui !",
+    "seeTheCabin": "Voir la cabane",
+    "offerings": [
+      "Cappuccino et boissons à base d'espresso",
+      "Petits-déjeuners frais",
+      "En-cas et douceurs locales",
+      "WiFi haut débit",
+      "Espace de travail confortable",
+      "Terrasse avec vue sur la mer"
+    ]
+  },
+  "gallery": {
+    "title": "Un aperçu du paradis",
+    "subtitle": "Photos de la cabane et de Sapzurro"
+  },
+  "lightbox": {
+    "open": "Agrandir la photo",
+    "close": "Fermer",
+    "previous": "Photo précédente",
+    "next": "Photo suivante"
+  },
+  "testimonials": {
+    "title": "Ce que disent nos hôtes",
+    "description": "De vraies expériences de voyageurs qui ont trouvé leur coin de paradis à la Cabaña Sancibrian.",
+    "items": [
+      {
+        "name": "Raul",
+        "location": "Colombie",
+        "text": "L'endroit est incroyable, il n'y a pas d'hébergement comme celui-ci à Sapzurro. Très confortable, avec tout le nécessaire et un très bon service. Je le recommande vivement !",
+        "platform": "Booking.com"
+      },
+      {
+        "name": "Montoya",
+        "location": "Mexique",
+        "text": "Très agréable, confortable, calme et très bien situé. Le monsieur qui s'occupe de tout est très professionnel. Recommandé à 100 % !",
+        "platform": "Booking.com"
+      }
+    ],
+    "via": "via"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "description": "Tout ce qu'il faut savoir avant de partir à l'aventure.",
+    "items": [
+      {
+        "question": "Comment se rendre à Sapzurro ?",
+        "answer": "Le plus rapide est de prendre l'avion jusqu'à l'aéroport d'Acandí (1 h depuis Medellín), puis un bateau jusqu'à Sapzurro (30 à 40 min). Vous pouvez aussi prendre un vol pour Apartadó ou Montería, un transport terrestre jusqu'à Necoclí (2 à 3 h), puis un bateau rapide jusqu'à Sapzurro (1 h 30 à 2 h). Nous pouvons vous aider à organiser tout le trajet."
+      },
+      {
+        "question": "Que comprend mon séjour ?",
+        "answer": "L'hébergement avec WiFi Starlink, électricité 24h/24, climatisation inverter à faible consommation (panneaux solaires, batteries ou réseau du village), ventilateurs individuels, linge de lit et serviettes haut de gamme, et l'accès au Hangar Café. Le bain extérieur d'herbes et de fleurs (eau chauffée au feu de bois, infusée de plantes apaisantes) est disponible sur demande préalable. Le petit-déjeuner et d'autres repas sont aussi disponibles sur demande."
+      },
+      {
+        "question": "Y a-t-il du réseau mobile ?",
+        "answer": "Le réseau mobile est limité et dépend de votre opérateur. Mais notre WiFi Starlink haut débit vous permet de rester connecté."
+      },
+      {
+        "question": "Quelle est la meilleure période pour venir ?",
+        "answer": "Sapzurro est magnifique toute l'année. De décembre à avril, le temps est plus sec. De mai à novembre, il pleut davantage et la nature est luxuriante. Les mois aux tarifs les plus bas sont février, juin et octobre ; consultez les tarifs sur la page La Cabane."
+      },
+      {
+        "question": "Puis-je télétravailler depuis la cabane ?",
+        "answer": "Absolument ! Tout est pensé pour les nomades numériques : Internet Starlink, électricité 24h/24, poste de travail avec chaise ergonomique et espace de coworking au Hangar Café."
+      },
+      {
+        "question": "Sapzurro est-il un endroit sûr ?",
+        "answer": "Très sûr ! C'est un petit village de pêcheurs à la communauté chaleureuse. Le plus grand risque est d'en tomber amoureux et de ne plus vouloir repartir !"
+      }
+    ]
+  },
+  "booking": {
+    "title": "Prêt pour l'aventure ?",
+    "subtitle": "Réservez votre séjour à La Cabane du Capitaine",
+    "description": "Choisissez votre plateforme préférée ou contactez-nous directement, sans frais de plateforme.",
+    "whatsappText": "Écrivez-nous sur WhatsApp",
+    "airbnbText": "Réserver sur Airbnb",
+    "bookingText": "Réserver sur Booking.com",
+    "directBookingNote": "Réservation directe, sans frais de plateforme",
+    "cryptoNote": "Paiements en crypto acceptés via Solana",
+    "bestRates": "Contact direct et réponses rapides",
+    "readReviews": "Lisez les avis et réservez en toute sécurité",
+    "flexibleCancellation": "Options d'annulation flexibles",
+    "questionsEmail": "Des questions ? Écrivez-nous à"
+  },
+  "sapzurro": {
+    "title": "Sapzurro : le secret le mieux gardé des Caraïbes",
+    "subtitle": "Au carrefour des continents",
+    "description": "Au cœur du Darién colombien, Sapzurro est un petit village de pêcheurs où la jungle rencontre la mer. Accessible uniquement en bateau, ce paradis offre une expérience unique de déconnexion totale.",
+    "highlights": [
+      "La Miel : plage panaméenne, à 20 minutes à pied",
+      "Capurganá : village voisin avec davantage de services",
+      "La biodiversité unique du Darién",
+      "Des eaux cristallines idéales pour le snorkeling",
+      "Le point de départ le plus rapide vers les îles San Blas (Panama)"
+    ],
+    "strategicLocation": "Sancibrian est votre porte d'entrée la plus rapide vers les îles San Blas (Guna Yala, Panama). Rejoignez nos expéditions tout compris de 4 à 5 nuits avec Akuatours : partez directement de Sapzurro, dormez sur 5 îles privées préservées et retrouvez l'hospitalité colombienne. Il n'y a pas de route plus simple vers le paradis.",
+    "safeHarbor": "Mouillage sûr",
+    "starlinkWifi": "WiFi Starlink",
+    "immigrationAvailable": "Service d'immigration"
+  },
+  "activities": {
+    "heroTitle": "L'aventure vous attend",
+    "heroSubtitle": "Que faire à Sapzurro",
+    "intro": "Des expéditions aux îles San Blas aux randonnées dans la jungle et au snorkeling sur les récifs coralliens, Sapzurro vous ouvre la porte d'aventures que vous ne trouverez nulle part ailleurs.",
+    "signatureTitle": "Nos expériences phares",
+    "signatureLabel": "Expérience phare",
+    "featuredLabel": "À la une",
+    "items": [
+      { "title": "Expédition aux îles San Blas", "description": "La route la plus rapide vers les îles San Blas (Guna Yala, Panama) commence ici. Formule tout compris de 4 à 5 nuits avec Akuatours : 2 nuits à Sapzurro + 2 à 3 nuits sur 5 îles privées. Formalités d'immigration, transferts, hébergement et repas compris. Nous nous occupons de tout." },
+      { "title": "Snorkeling et plongée à Cabo Tiburón", "description": "Explorez les récifs coralliens de Cabo Tiburón, la première plage du continent sud-américain. Des eaux caribéennes cristallines et une vie marine impressionnante." },
+      { "title": "Randonnée jusqu'à La Miel", "description": "Un sentier de 20 minutes dans la jungle jusqu'à une plage panaméenne préservée. Emportez votre passeport ou votre pièce d'identité pour vous enregistrer au poste-frontière." },
+      { "title": "Kayak ou balade en bateau dans la baie", "description": "Pagayez le long de la côte et découvrez des criques cachées dans les eaux turquoise des Caraïbes." },
+      { "title": "Observation des oiseaux", "description": "Observez des espèces exotiques (toucans, perroquets et oiseaux endémiques) dans la riche biodiversité du Darién." },
+      { "title": "Pêche artisanale", "description": "Tentez votre chance avec les pêcheurs du village dans les eaux des Caraïbes." },
+      { "title": "Randonnée jusqu'à Capurganá", "description": "Suivez le sentier de jungle qui relie Sapzurro au charmant village de Capurganá (environ 2 heures à pied). Forêt tropicale dense, vues sur la côte et aventure à l'état pur." },
+      { "title": "Gastronomie locale", "description": "Savourez des fruits de mer frais à la Cabaña Cangrejales et dans les restaurants du village. De la cazuela de mariscos (cassolette de fruits de mer) au poisson entier grillé : les saveurs de la côte du Darién." },
+      { "title": "Capurganá, Playa Soledad et El Aguacate", "description": "Excursion en bateau depuis Sapzurro : premier arrêt à Capurganá, puis Playa Soledad et El Aguacate. Repas local compris sur place. Une journée complète sur les plages du Darién, transport en bateau inclus." },
+      { "title": "Se détendre, tout simplement", "description": "Un hamac, un livre et le bruit des vagues. Le bonheur." }
+    ],
+    "startAdventure": "Commencez l'aventure",
+    "startAdventureDesc": "Nous pouvons vous aider à organiser activités, excursions et guides locaux.",
+    "bookYourStay": "Réservez votre séjour",
+    "seeTheCabin": "Voir la cabane"
+  },
+  "howToGetHere": {
+    "title": "Votre voyage vers le paradis",
+    "subtitle": "Tous les chemins (et tous les bateaux) mènent à Sapzurro",
+    "intro": "Sapzurro n'est accessible qu'en bateau, ce qui en fait un vrai paradis caché. Le voyage fait partie de l'aventure ! Nous pouvons vous aider à organiser votre transport, d'où que vous partiez.",
+    "routesTitle": "Itinéraires vers Sapzurro",
+    "from": "Depuis",
+    "note": "Note :",
+    "routes": [
+      {
+        "from": "Medellín (via Apartadó)",
+        "steps": ["Vol jusqu'à Apartadó (45 min) ou bus (8 h)", "Van partagé jusqu'à Turbo (1 h 30) ou Necoclí (2 h 30)", "Bateau rapide jusqu'à Sapzurro (1 h 30 à 2 h)"],
+        "duration": "Environ 5 à 6 heures au total (en avion)"
+      },
+      {
+        "from": "Medellín → Capurganá, vol direct (charter)",
+        "steps": ["Vol charter Medellín → Capurganá, Las Brujas (environ 1 h)", "Bateau Capurganá → Sapzurro (15 min)"],
+        "duration": "Environ 1 h 30 au total",
+        "note": "Il n'y a pas de vols réguliers sur cette ligne pour le moment. Satena effectue des essais pour la rouvrir. En attendant, il reste le vol charter. Écrivez-nous avant de réserver : nous vous dirons ce qui est disponible."
+      },
+      {
+        "from": "Medellín (via Acandí)",
+        "steps": ["Vol jusqu'à l'aéroport d'Acandí (1 h) avec Satena, SEARCA* ou Moon Flights", "Taxi/moto jusqu'au ponton de Capurganá (15 min)", "Bateau Capurganá → Sapzurro (15 min)"],
+        "duration": "Environ 2 h 30 au total",
+        "note": "Itinéraire le plus fréquent. *SEARCA exploite les avions, mais les billets s'achètent chez Nautilos ou San Germán Express (pas de vente directe). Confirmez votre vol 24 h à l'avance."
+      },
+      {
+        "from": "Bogotá",
+        "steps": ["Vol jusqu'à Montería ou Apartadó (1 h 30)", "Transport terrestre jusqu'à Turbo (1 h 30 à 2 h) ou Necoclí (2 à 3 h)", "Bateau rapide jusqu'à Sapzurro (1 h 30 à 2 h)"],
+        "duration": "Environ 6 à 7 heures au total"
+      },
+      {
+        "from": "Carthagène",
+        "steps": ["Bus jusqu'à Montería (6 h) ou vol (45 min)", "Transport jusqu'à Turbo (2 h) ou Necoclí (3 h)", "Bateau jusqu'à Sapzurro (1 h 30 à 2 h)"],
+        "duration": "Variable"
+      },
+      {
+        "from": "Necoclí / Turbo",
+        "steps": ["Rendez-vous au ponton de Necoclí ou de Turbo", "Bateau el Caribe SAS : Necoclí → Capurganá → Sapzurro (1 h 30 à 2 h)", "Départs tous les jours le matin (vers 8h00)"],
+        "duration": "Environ 1 h 30 à 2 heures",
+        "note": "Compagnie principale : el Caribe SAS. Trajet Necoclí → Capurganá → Sapzurro. Arrivez au ponton 30 min à l'avance : les places partent vite en haute saison."
+      },
+      {
+        "from": "Îles San Blas (Panama)",
+        "steps": ["Naviguez vers le sud le long de la côte", "Passez l'immigration à Puerto Obaldía", "Courte navigation jusqu'à Sapzurro"],
+        "duration": "Variable selon le vent",
+        "note": "Escale appréciée des voiliers en route vers Carthagène"
+      }
+    ],
+    "travelTipsTitle": "Conseils de voyage essentiels",
+    "tips": [
+      "Les bateaux partent surtout le matin (6h-8h)",
+      "Prévoyez des espèces : il y a un distributeur à Capurganá, mais il ne fonctionne pas toujours",
+      "Voyagez léger : les bateaux limitent les bagages",
+      "Utilisez une crème solaire biodégradable pour protéger nos récifs",
+      "Excursion à La Miel (Panama) : emportez votre passeport ou votre pièce d'identité"
+    ],
+    "mapTitle": "Où se trouve Sapzurro ?",
+    "mapDescription": "Dans la région du Darién, en Colombie, juste à la frontière avec le Panama. Sapzurro se trouve là où la jungle rencontre la mer des Caraïbes.",
+    "walkToPanama": "à pied jusqu'au Panama",
+    "boatToCapurgana": "en bateau jusqu'à Capurganá",
+    "boatFromNecoclí": "en bateau depuis Necoclí",
+    "needHelp": "Besoin d'aide pour organiser votre voyage ?",
+    "needHelpDesc": "Nous pouvons vous aider à organiser tout votre voyage de porte à porte, avec des conseils personnalisés et la réservation des transports.",
+    "whatsappHelp": "Écrivez-nous sur WhatsApp",
+    "emailUs": "Envoyez-nous un e-mail",
+    "responseTime": "Réponse sous 24 heures • Nous parlons anglais et espagnol"
+  },
+  "contact": {
+    "heroTitle": "Contactez-nous",
+    "heroSubtitle": "Nous sommes là pour vous aider à préparer votre escapade idéale",
+    "waysToReachUs": "Comment nous joindre",
+    "whatsappTitle": "WhatsApp",
+    "whatsappDesc": "La réponse la plus rapide. Écrivez-nous quand vous voulez !",
+    "emailTitle": "E-mail",
+    "emailDesc": "Pour les questions et demandes détaillées",
+    "instagramTitle": "Instagram",
+    "instagramDesc": "Voyez nos dernières photos et stories",
+    "beforeContact": "Avant de nous contacter",
+    "whatInfoTitle": "Quelles informations inclure dans ma demande ?",
+    "whatInfoItems": [
+      "Dates d'arrivée et de départ",
+      "Nombre de personnes",
+      "Demandes particulières ou questions",
+      "Votre moyen de contact préféré"
+    ],
+    "responseTitle": "Sous quel délai répondez-vous ?",
+    "responseText": "Nous répondons en général aux messages WhatsApp en 2 à 4 heures pendant les heures de bureau, et aux e-mails sous 24 heures. Nous parlons couramment anglais et espagnol.",
+    "cancellationTitle": "Quelle est votre politique d'annulation ?",
+    "cancellationText": "Annulation gratuite jusqu'à 7 jours avant l'arrivée. D'autres conditions peuvent s'appliquer sur Airbnb et Booking.com. Contactez-nous directement pour les tarifs les plus flexibles.",
+    "readyToBook": "Prêt à réserver ?",
+    "whatsappMessage": "Bonjour ! J'aimerais en savoir plus sur les disponibilités et les tarifs de la Cabaña Sancibrian."
+  },
+  "footer": {
+    "tagline": "Votre oasis au carrefour des continents. Hébergement haut de gamme à quelques pas de Playa Bonita, à Sapzurro, en Colombie.",
+    "quickLinks": "Liens rapides",
+    "contact": "Contact",
+    "bookYourStay": "Réservez votre séjour",
+    "whatsappDirect": "WhatsApp direct",
+    "allRightsReserved": "Tous droits réservés.",
+    "inLovingMemory": "À la mémoire du Capitaine Diego Domínguez Escobar"
+  },
+  "instagram": {
+    "title": "Suivez nos aventures",
+    "subtitle": "Suivez-nous sur Instagram pour un peu de paradis chaque jour",
+    "followUs": "Suivre @SancibrianSapzurro"
+  },
+  "whatsapp": {
+    "tooltip": "Discutez avec nous !",
+    "ariaLabel": "Contactez-nous sur WhatsApp"
+  },
+  "blog": {
+    "title": "Le journal de bord du Capitaine",
+    "description": "Histoires, guides de voyage et récits de la côte caraïbe de Colombie.",
+    "readMore": "Lire la suite",
+    "noPosts": "Pas encore d'histoires. Revenez bientôt !",
+    "minRead": "min de lecture",
+    "backToList": "Retour à toutes les histoires",
+    "otherLanguage": "Article en anglais"
+  },
+  "common": {
+    "backToHome": "Retour à l'accueil"
+  }
+}

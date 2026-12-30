@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
-import { type Locale } from "@/lib/i18n/config";
+import { languageAlternates, pick, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import HowToGetHereClient from "./HowToGetHereClient";
 
@@ -11,11 +11,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const dict = await getDictionary(locale as Locale);
-  const isEs = locale === "es";
 
-  const title = isEs
-    ? "Cómo Llegar a Sapzurro, Colombia 2026 — Guía Completa | Cabaña Sancibrian"
-    : "How to Get to Sapzurro, Colombia 2026 — Complete Guide | Cabaña Sancibrian";
+  const title = pick(locale, {
+    en: "How to Get to Sapzurro, Colombia 2026 — Complete Guide | Cabaña Sancibrian",
+    es: "Cómo Llegar a Sapzurro, Colombia 2026 — Guía Completa | Cabaña Sancibrian",
+    fr: "Comment aller à Sapzurro, Colombie, en 2026 : guide complet | Cabaña Sancibrian",
+  });
 
   const description = dict.howToGetHere.intro;
 
@@ -24,7 +25,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/${locale}/how-to-get-here`,
-      languages: { en: "/en/how-to-get-here", es: "/es/how-to-get-here" },
+      languages: languageAlternates("/how-to-get-here"),
     },
     openGraph: {
       type: "website",

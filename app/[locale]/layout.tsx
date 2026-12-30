@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SITE_CONFIG, CONTACT } from "@/lib/constants";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { languageAlternates, localeTags, locales, pick, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { DictionaryProvider } from "@/lib/i18n/DictionaryProvider";
 import type { LodgingBusinessSchema } from "@/lib/schema";
@@ -35,14 +35,11 @@ export async function generateMetadata({
     },
     alternates: {
       canonical: `/${locale}`,
-      languages: {
-        en: "/en",
-        es: "/es",
-      },
+      languages: languageAlternates(),
     },
     openGraph: {
       type: "website",
-      locale: locale === "es" ? "es_CO" : "en_US",
+      locale: pick(locale, localeTags).replace("-", "_"),
       url: `${SITE_CONFIG.url}/${locale}`,
       title: dict.site.title,
       description: dict.site.description,
@@ -75,8 +72,6 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   const dict = await getDictionary(locale as Locale);
-
-  const isEs = locale === "es";
 
   const jsonLd: LodgingBusinessSchema = {
     "@context": "https://schema.org",
@@ -130,9 +125,11 @@ export default async function LocaleLayout({
           ratingValue: "10",
           bestRating: "10",
         },
-        reviewBody: isEs
-          ? "El lugar es increíble — no hay una acomodación como esta en Sapzurro. Muy cómoda, con todo lo necesario y el servicio es muy bueno. ¡Muy recomendado!"
-          : "The place is amazing — there is no accommodation like this in Sapzurro. Very comfortable, with everything you need and excellent service. Highly recommended.",
+        reviewBody: pick(locale, {
+    en: "The place is amazing — there is no accommodation like this in Sapzurro. Very comfortable, with everything you need and excellent service. Highly recommended.",
+    es: "El lugar es increíble — no hay una acomodación como esta en Sapzurro. Muy cómoda, con todo lo necesario y el servicio es muy bueno. ¡Muy recomendado!",
+    fr: "L'endroit est incroyable, il n'y a pas d'hébergement comme celui-ci à Sapzurro. Très confortable, avec tout le nécessaire et un très bon service. Je le recommande vivement !",
+  }),
         publisher: { "@type": "Organization", name: "Booking.com" },
       },
       {
@@ -144,9 +141,11 @@ export default async function LocaleLayout({
           ratingValue: "10",
           bestRating: "10",
         },
-        reviewBody: isEs
-          ? "Muy agradable, cómodo, tranquilo y en una excelente ubicación. El señor que atiende todo es muy profesional. ¡100% recomendado!"
-          : "Very nice, comfortable, quiet, and in an excellent location. The host is attentive to everything and completely professional. 100% recommended.",
+        reviewBody: pick(locale, {
+    en: "Very nice, comfortable, quiet, and in an excellent location. The host is attentive to everything and completely professional. 100% recommended.",
+    es: "Muy agradable, cómodo, tranquilo y en una excelente ubicación. El señor que atiende todo es muy profesional. ¡100% recomendado!",
+    fr: "Très agréable, confortable, calme et très bien situé. Le monsieur qui s'occupe de tout est très professionnel. Recommandé à 100 % !",
+  }),
         publisher: { "@type": "Organization", name: "Booking.com" },
       },
     ],
@@ -176,9 +175,11 @@ export default async function LocaleLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Header />
-      <main className="min-h-screen">{children}</main>
-      <Footer />
+      <div lang={locale}>
+        <Header />
+        <main className="min-h-screen">{children}</main>
+        <Footer />
+      </div>
       {process.env.NEXT_PUBLIC_GA_ID && (
         <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
       )}

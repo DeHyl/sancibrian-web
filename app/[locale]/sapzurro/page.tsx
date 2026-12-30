@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
-import { type Locale } from "@/lib/i18n/config";
+import { languageAlternates, pick, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import SapzurroClient from "./SapzurroClient";
 
@@ -11,11 +11,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const dict = await getDictionary(locale as Locale);
-  const isEs = locale === "es";
 
-  const title = isEs
-    ? "Sapzurro, Colombia — El Secreto Mejor Guardado del Caribe | Cabaña Sancibrian"
-    : "Sapzurro, Colombia — The Caribbean's Best-Kept Secret | Cabaña Sancibrian";
+  const title = pick(locale, {
+    en: "Sapzurro, Colombia — The Caribbean's Best-Kept Secret | Cabaña Sancibrian",
+    es: "Sapzurro, Colombia — El Secreto Mejor Guardado del Caribe | Cabaña Sancibrian",
+    fr: "Sapzurro, Colombie : le secret le mieux gardé des Caraïbes | Cabaña Sancibrian",
+  });
 
   const description = dict.sapzurro.description;
 
@@ -24,7 +25,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/${locale}/sapzurro`,
-      languages: { en: "/en/sapzurro", es: "/es/sapzurro" },
+      languages: languageAlternates("/sapzurro"),
     },
     openGraph: {
       type: "website",

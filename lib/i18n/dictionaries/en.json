@@ -12,7 +12,8 @@
     "howToGetHere": "How to Get Here",
     "contact": "Contact",
     "blog": "Captain's Log",
-    "bookNow": "Book Now"
+    "bookNow": "Book Now",
+    "language": "Language"
   },
   "hero": {
     "headlines": [
@@ -263,6 +264,8 @@
     "heroSubtitle": "Things to Do in Sapzurro",
     "intro": "From San Blas island expeditions to jungle hikes and coral reef snorkeling, Sapzurro is your gateway to adventures found nowhere else on Earth.",
     "signatureTitle": "Signature Experiences",
+    "signatureLabel": "Signature Experience",
+    "featuredLabel": "Featured",
     "items": [
       { "title": "San Blas Islands Expedition", "description": "The fastest route to the San Blas Islands (Guna Yala, Panama) starts right here. All-inclusive 4–5 night package with Akuatours: 2 nights in Sapzurro + 2–3 nights on 5 private islands. Immigration, transfers, accommodation, and meals all included. We coordinate everything." },
       { "title": "Snorkeling & Diving at Cabo Tiburón", "description": "Explore vibrant coral reefs at Cabo Tiburón — the first beach on the South American continent. Crystal-clear Caribbean waters with stunning marine life await." },
@@ -396,7 +399,8 @@
     "readMore": "Read More",
     "noPosts": "No stories yet. Check back soon!",
     "minRead": "min read",
-    "backToList": "Back to all stories"
+    "backToList": "Back to all stories",
+    "otherLanguage": "Article in English"
   },
   "common": {
     "backToHome": "Back to Home"

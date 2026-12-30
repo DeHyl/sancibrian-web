@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
-import { type Locale } from "@/lib/i18n/config";
+import { languageAlternates, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { getAllPosts } from "@/lib/blog";
+import { getPostsWithFallback } from "@/lib/blog";
 import BlogListClient from "./BlogListClient";
 
 export async function generateMetadata({
@@ -18,10 +18,7 @@ export async function generateMetadata({
     description: dict.blog.description,
     alternates: {
       canonical: `/${locale}/blog`,
-      languages: {
-        en: "/en/blog",
-        es: "/es/blog",
-      },
+      languages: languageAlternates("/blog"),
     },
   };
 }
@@ -33,7 +30,7 @@ export default async function BlogPage({
 }) {
   const { locale } = await params;
   const dict = await getDictionary(locale as Locale);
-  const posts = getAllPosts(locale as Locale);
+  const posts = getPostsWithFallback(locale as Locale);
 
   return <BlogListClient posts={posts} dict={dict.blog} locale={locale} />;
 }

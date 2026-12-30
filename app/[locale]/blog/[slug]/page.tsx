@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SITE_CONFIG } from "@/lib/constants";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { localeTags, locales, pick, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { getPostBySlug, getAllSlugs } from "@/lib/blog";
 import type { BlogPostingSchema } from "@/lib/schema";
@@ -91,7 +91,7 @@ export default async function BlogPostPage({
       url: SITE_CONFIG.url,
     },
     url: `${SITE_CONFIG.url}/${locale}/blog/${slug}`,
-    inLanguage: locale === "es" ? "es-CO" : "en-US",
+    inLanguage: pick(locale, localeTags),
     keywords: post.tags,
     mainEntityOfPage: {
       "@type": "WebPage",

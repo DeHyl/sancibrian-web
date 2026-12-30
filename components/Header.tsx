@@ -3,16 +3,15 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { ROUTES, SITE_CONFIG } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { LanguageList, LanguageMenu } from "@/components/LanguageMenu";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { dict, locale } = useDictionary();
-  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -22,9 +21,6 @@ export default function Header() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  const otherLocale = locale === "en" ? "es" : "en";
-  const switchLocalePath = pathname.replace(`/${locale}`, `/${otherLocale}`);
 
   const navItems = ROUTES.map((route) => ({
     name: dict.nav[route.key as keyof typeof dict.nav] || route.key,
@@ -75,17 +71,7 @@ export default function Header() {
               </Link>
             ))}
 
-            {/* Language Toggle */}
-            <Link
-              href={switchLocalePath}
-              className={`font-medium text-sm px-3 py-1 rounded-full border transition-colors ${
-                isScrolled
-                  ? "border-caribe text-caribe hover:bg-caribe hover:text-perla"
-                  : "border-perla text-perla hover:bg-perla/20"
-              }`}
-            >
-              {otherLocale.toUpperCase()}
-            </Link>
+            <LanguageMenu isScrolled={isScrolled} />
 
             <Link
               href={`/${locale}/contact`}
@@ -143,13 +129,7 @@ export default function Header() {
                     {item.name}
                   </Link>
                 ))}
-                <Link
-                  href={switchLocalePath}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="block text-caribe hover:text-bronze font-medium py-2"
-                >
-                  {otherLocale === "en" ? "English" : "Español"}
-                </Link>
+                <LanguageList onSelect={() => setIsMobileMenuOpen(false)} />
                 <Link
                   href={`/${locale}/contact`}
                   onClick={() => setIsMobileMenuOpen(false)}

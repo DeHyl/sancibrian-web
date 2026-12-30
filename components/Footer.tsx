@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { SITE_CONFIG, CONTACT, ROUTES } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { pick } from "@/lib/i18n/config";
 
 export default function Footer() {
   const { dict, locale } = useDictionary();
@@ -174,7 +175,11 @@ export default function Footer() {
               href={`/${locale}/privacy`}
               className="hover:text-bronze transition-colors underline underline-offset-2"
             >
-              {locale === "es" ? "Política de Tratamiento de Datos" : "Privacy & Data Policy"}
+              {pick(locale, {
+                en: "Privacy & Data Policy",
+                es: "Política de Tratamiento de Datos",
+                fr: "Politique de confidentialité",
+              })}
             </Link>
             {" · "}
             <span>Dehyl SAS — NIT 901.563.857-9</span>
