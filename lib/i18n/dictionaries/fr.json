@@ -297,10 +297,10 @@
         "duration": "Environ 5 à 6 heures au total (en avion)"
       },
       {
-        "from": "Medellín → Capurganá, vol direct (Clic Air)",
-        "steps": ["Vol direct Medellín (Olaya Herrera) → Capurganá, Las Brujas (50 à 55 min) avec Clic Air", "Bateau Capurganá → Sapzurro (15 min)"],
+        "from": "Medellín → Capurganá, vol direct (charter)",
+        "steps": ["Vol charter Medellín → Capurganá, Las Brujas (environ 1 h)", "Bateau Capurganá → Sapzurro (15 min)"],
         "duration": "Environ 1 h 30 au total",
-        "note": "Depuis novembre 2025 : l'itinéraire le plus direct. Billets sur clic-air.com ou dans les agences agréées. Départ d'Olaya Herrera, sans passer par Rionegro."
+        "note": "Il n'y a pas de vols réguliers sur cette ligne pour le moment. Satena effectue des essais pour la rouvrir. En attendant, il reste le vol charter. Écrivez-nous avant de réserver : nous vous dirons ce qui est disponible."
       },
       {
         "from": "Medellín (via Acandí)",
