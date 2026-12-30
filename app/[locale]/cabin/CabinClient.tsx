@@ -5,10 +5,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { CABIN_IMAGES, CONTACT } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { useLightbox, ZoomButton } from "@/components/Lightbox";
 
 export default function CabinPage() {
   const { dict, locale } = useDictionary();
   const t = dict.cabin;
+  const { open, lightbox } = useLightbox(CABIN_IMAGES);
   const booking = dict.booking;
 
   return (
@@ -131,6 +133,7 @@ export default function CabinPage() {
                     fill
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
+                  <ZoomButton alt={image.alt} onClick={() => open(index)} />
                 </motion.div>
               ))}
             </div>
@@ -367,6 +370,7 @@ export default function CabinPage() {
           <span>←</span> {dict.common.backToHome}
         </Link>
       </section>
+      {lightbox}
     </div>
   );
 }

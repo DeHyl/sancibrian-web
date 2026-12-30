@@ -173,6 +173,12 @@
     "title": "Gallery",
     "subtitle": "A glimpse of paradise"
   },
+  "lightbox": {
+    "open": "Enlarge photo",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo"
+  },
   "testimonials": {
     "title": "What Our Guests Say",
     "description": "Real experiences from travelers who've discovered their own paradise at Cabaña Sancibrian.",
