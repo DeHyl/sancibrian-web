@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
-import { type Locale } from "@/lib/i18n/config";
+import { languageAlternates, pick, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import ActivitiesClient from "./ActivitiesClient";
 
@@ -11,11 +11,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const dict = await getDictionary(locale as Locale);
-  const isEs = locale === "es";
 
-  const title = isEs
-    ? "Qué Hacer en Sapzurro — Actividades y Aventuras | Cabaña Sancibrian"
-    : "Things to Do in Sapzurro — Activities & Adventures | Cabaña Sancibrian";
+  const title = pick(locale, {
+    en: "Things to Do in Sapzurro — Activities & Adventures | Cabaña Sancibrian",
+    es: "Qué Hacer en Sapzurro — Actividades y Aventuras | Cabaña Sancibrian",
+    fr: "Que faire à Sapzurro : activités et aventures | Cabaña Sancibrian",
+  });
 
   const description = dict.activities.intro;
 
@@ -24,7 +25,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/${locale}/activities`,
-      languages: { en: "/en/activities", es: "/es/activities" },
+      languages: languageAlternates("/activities"),
     },
     openGraph: {
       type: "website",

@@ -24,6 +24,9 @@ export default function NotFound() {
           <p className="text-lg text-[#1A1A1A]/60 mb-2">
             Página No Encontrada
           </p>
+          <p lang="fr" className="text-lg text-[#1A1A1A]/60 mb-2">
+            Page introuvable
+          </p>
 
           <p className="text-[#1A1A1A]/50 mb-8">
             Looks like this page drifted out to sea.
@@ -43,6 +46,12 @@ export default function NotFound() {
               className="inline-block border-2 border-[#0A4D68] text-[#0A4D68] px-8 py-3 rounded-full font-semibold hover:bg-[#0A4D68]/10 transition-colors"
             >
               Ir al Inicio (Español)
+            </Link>
+            <Link
+              href="/fr"
+              className="inline-block border-2 border-[#0A4D68] text-[#0A4D68] px-8 py-3 rounded-full font-semibold hover:bg-[#0A4D68]/10 transition-colors"
+            >
+              Accueil (Français)
             </Link>
           </div>
         </div>

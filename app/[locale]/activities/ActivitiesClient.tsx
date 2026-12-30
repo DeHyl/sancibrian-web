@@ -140,7 +140,7 @@ export default function ActivitiesPage() {
                 <div className="absolute inset-0 flex items-center px-8 md:px-16">
                   <div className="max-w-xl text-white">
                     <span className="inline-block text-sm font-semibold text-arena uppercase tracking-widest mb-3">
-                      ✈ Signature Experience
+                      ✈ {t.signatureLabel}
                     </span>
                     <h3 className="text-4xl md:text-5xl font-display font-bold mb-4 text-shadow-lg">
                       {t.items[0]?.title}
@@ -165,7 +165,7 @@ export default function ActivitiesPage() {
                 </div>
                 <div>
                   <span className="inline-block text-sm font-semibold text-coral uppercase tracking-widest mb-3">
-                    ★ Featured
+                    ★ {t.featuredLabel}
                   </span>
                   <h3 className="text-3xl font-display font-bold text-caribe mb-4">
                     {t.items[1]?.title}
@@ -180,7 +180,7 @@ export default function ActivitiesPage() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 <div className="order-2 lg:order-1">
                   <span className="inline-block text-sm font-semibold text-coral uppercase tracking-widest mb-3">
-                    ★ Featured
+                    ★ {t.featuredLabel}
                   </span>
                   <h3 className="text-3xl font-display font-bold text-caribe mb-4">
                     {t.items[6]?.title}
@@ -213,7 +213,7 @@ export default function ActivitiesPage() {
                 </div>
                 <div>
                   <span className="inline-block text-sm font-semibold text-coral uppercase tracking-widest mb-3">
-                    ★ Featured
+                    ★ {t.featuredLabel}
                   </span>
                   <h3 className="text-3xl font-display font-bold text-caribe mb-4">
                     {t.items[7]?.title}

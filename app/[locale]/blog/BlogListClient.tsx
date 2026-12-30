@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import type { BlogPostMeta } from "@/lib/blog";
+import { localeTags, pick } from "@/lib/i18n/config";
 
 interface BlogListClientProps {
   posts: BlogPostMeta[];
@@ -13,6 +14,7 @@ interface BlogListClientProps {
     readMore: string;
     noPosts: string;
     minRead: string;
+    otherLanguage: string;
   };
   locale: string;
 }
@@ -57,7 +59,7 @@ export default function BlogListClient({
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
               <Link
-                href={`/${locale}/blog/${post.slug}`}
+                href={`/${post.locale}/blog/${post.slug}`}
                 className="group block bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
@@ -73,7 +75,7 @@ export default function BlogListClient({
                   <div className="flex items-center gap-3 text-sm text-oscuro/50 mb-3">
                     <time dateTime={post.date}>
                       {new Date(post.date).toLocaleDateString(
-                        locale === "es" ? "es-CO" : "en-US",
+                        pick(locale, localeTags),
                         { year: "numeric", month: "long", day: "numeric" }
                       )}
                     </time>
@@ -92,10 +94,13 @@ export default function BlogListClient({
                       ))}
                     </div>
                   )}
-                  <h2 className="text-xl font-bold text-oscuro group-hover:text-caribe transition-colors mb-2">
+                  {post.locale !== locale && (
+                    <p className="text-sm font-semibold text-caribe mb-2">{dict.otherLanguage}</p>
+                  )}
+                  <h2 lang={post.locale} className="text-xl font-bold text-oscuro group-hover:text-caribe transition-colors mb-2">
                     {post.title}
                   </h2>
-                  <p className="text-oscuro/60 text-sm line-clamp-3">
+                  <p lang={post.locale} className="text-oscuro/60 text-sm line-clamp-3">
                     {post.description}
                   </p>
                   <span className="inline-block mt-4 text-coral font-semibold text-sm group-hover:translate-x-1 transition-transform">

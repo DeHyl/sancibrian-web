@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import readingTime from "reading-time";
-import type { Locale } from "@/lib/i18n/config";
+import { defaultLocale, type Locale } from "@/lib/i18n/config";
 
 export interface BlogPost {
   slug: string;
@@ -79,6 +79,12 @@ export function getAllPosts(locale: Locale): BlogPostMeta[] {
   return posts.sort(
     (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
   );
+}
+
+/** Posts for the blog list. A language with no articles yet lists the English ones. */
+export function getPostsWithFallback(locale: Locale): BlogPostMeta[] {
+  const posts = getAllPosts(locale);
+  return posts.length > 0 ? posts : getAllPosts(defaultLocale);
 }
 
 export function getAllSlugs(locale: Locale): string[] {

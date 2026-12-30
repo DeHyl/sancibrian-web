@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/constants";
-import { type Locale } from "@/lib/i18n/config";
+import { languageAlternates, pick, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import CafeClient from "./CafeClient";
 
@@ -11,11 +11,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const dict = await getDictionary(locale as Locale);
-  const isEs = locale === "es";
 
-  const title = isEs
-    ? "Hangar Café & Coworking en Sapzurro | Cabaña Sancibrian"
-    : "Hangar Café & Coworking Space in Sapzurro | Cabaña Sancibrian";
+  const title = pick(locale, {
+    en: "Hangar Café & Coworking Space in Sapzurro | Cabaña Sancibrian",
+    es: "Hangar Café & Coworking en Sapzurro | Cabaña Sancibrian",
+    fr: "Hangar Café et coworking à Sapzurro | Cabaña Sancibrian",
+  });
 
   const description = dict.cafe.description;
 
@@ -24,7 +25,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/${locale}/cafe`,
-      languages: { en: "/en/cafe", es: "/es/cafe" },
+      languages: languageAlternates("/cafe"),
     },
     openGraph: {
       type: "website",

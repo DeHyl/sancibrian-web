@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_CONFIG, ROUTES } from "@/lib/constants";
-import { locales } from "@/lib/i18n/config";
+import { locales, languageAlternates } from "@/lib/i18n/config";
 import { getAllPosts } from "@/lib/blog";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -8,7 +8,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const entries: MetadataRoute.Sitemap = [];
 
-  // Static pages — both locales
+  // Static pages, every locale
   for (const locale of locales) {
     for (const route of ROUTES) {
       const path = route.href === "/" ? "" : route.href;
@@ -18,16 +18,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: route.key === "home" ? "weekly" : "monthly",
         priority: route.key === "home" ? 1.0 : 0.8,
         alternates: {
-          languages: {
-            en: `${baseUrl}/en${path}`,
-            es: `${baseUrl}/es${path}`,
-          },
+          languages: languageAlternates(path, baseUrl),
         },
       });
     }
   }
 
-  // Blog posts — both locales
+  // Blog posts, written in English and Spanish
   const posts = await getAllPosts("en");
   for (const post of posts) {
     entries.push({

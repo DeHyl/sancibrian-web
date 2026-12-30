@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { locales, pick, type Locale } from "@/lib/i18n/config";
 import { notFound } from "next/navigation";
 
 export async function generateStaticParams() {
@@ -13,14 +13,17 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const isEs = locale === "es";
   return {
-    title: isEs
-      ? "Política de Tratamiento de Datos — Cabaña Sancibrian"
-      : "Privacy & Data Policy — Cabaña Sancibrian",
-    description: isEs
-      ? "Política de tratamiento y protección de datos personales de Dehyl SAS — Cabaña Sancibrian, Sapzurro, Colombia. Cumplimiento Ley 1581 de 2012."
-      : "Privacy and personal data treatment policy of Dehyl SAS — Cabaña Sancibrian, Sapzurro, Colombia.",
+    title: pick(locale, {
+      en: "Privacy & Data Policy — Cabaña Sancibrian",
+      es: "Política de Tratamiento de Datos — Cabaña Sancibrian",
+      fr: "Politique de confidentialité | Cabaña Sancibrian",
+    }),
+    description: pick(locale, {
+      en: "Privacy and personal data treatment policy of Dehyl SAS — Cabaña Sancibrian, Sapzurro, Colombia.",
+      es: "Política de tratamiento y protección de datos personales de Dehyl SAS — Cabaña Sancibrian, Sapzurro, Colombia. Cumplimiento Ley 1581 de 2012.",
+      fr: "Politique de confidentialité et de protection des données personnelles de Dehyl SAS, Cabaña Sancibrian, Sapzurro, Colombie.",
+    }),
     robots: { index: false },
   };
 }
@@ -33,7 +36,6 @@ export default async function PrivacyPage({
   const { locale } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   const dict = await getDictionary(locale as Locale);
-  const isEs = locale === "es";
 
   return (
     <div className="min-h-screen bg-perla pt-28 pb-20">
@@ -48,7 +50,7 @@ export default async function PrivacyPage({
         </Link>
 
         <div className="bg-white rounded-2xl shadow-lg p-8 md:p-14 prose prose-slate max-w-none">
-          {isEs ? <PolicyES /> : <PolicyEN />}
+          {pick(locale, { en: <PolicyEN />, es: <PolicyES />, fr: <PolicyFR /> })}
         </div>
       </div>
     </div>
@@ -484,6 +486,167 @@ function PolicyEN() {
         <p>
           Dehyl SAS — NIT 901.563.857-9<br />
           Cabaña Sancibrian, Sapzurro, Chocó, Colombia<br />
+          <a href="mailto:hola@sancibrian.com" className="text-caribe">hola@sancibrian.com</a>{" "}
+          ·{" "}
+          <a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer" className="text-caribe">
+            +57 305 328 3357
+          </a>
+        </p>
+      </div>
+    </>
+  );
+}
+
+/* ─── FRENCH VERSION ──────────────────────────────────────── */
+function PolicyFR() {
+  return (
+    <>
+      <h1 className="text-3xl md:text-4xl font-display font-bold text-oscuro mb-2">
+        Politique de confidentialité et de protection des données personnelles
+      </h1>
+      <p className="text-sm text-oscuro/50 mb-10">
+        Version 1.0, en vigueur depuis le 1er mars 2026
+      </p>
+
+      <p className="text-oscuro/70 italic mb-8 border-l-4 border-arena pl-4">
+        Cette politique est établie conformément à la loi colombienne 1581 de 2012 sur la protection
+        des données personnelles. La version juridiquement contraignante est le texte espagnol,
+        disponible sur{" "}
+        <a href="/es/privacy" className="text-caribe underline">/es/privacy</a>.
+      </p>
+
+      <Section title="1. Responsable du traitement">
+        <p>
+          <strong>Société :</strong> Dehyl SAS<br />
+          <strong>Identifiant fiscal (NIT) :</strong> 901.563.857-9<br />
+          <strong>Marque :</strong> Cabaña Sancibrian<br />
+          <strong>Adresse :</strong> Carrera 30 # 7a – 167 Int 706, Medellín, Antioquia, Colombia<br />
+          <strong>Site web :</strong> <a href="https://sancibrian.com" target="_blank" rel="noopener noreferrer">sancibrian.com</a><br />
+          <strong>E-mail :</strong>{" "}
+          <a href="mailto:hola@sancibrian.com">hola@sancibrian.com</a><br />
+          <strong>WhatsApp :</strong>{" "}
+          <a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer">+57 305 328 3357</a>
+        </p>
+      </Section>
+
+      <Section title="2. Cadre légal">
+        <p>
+          Cette politique respecte la loi colombienne 1581 de 2012 (protection des données personnelles), le décret 1377 de 2013 et la Constitution colombienne (article 15, droit à l’habeas data). L’autorité de contrôle est la <strong>Superintendencia de Industria y Comercio (SIC)</strong>.
+        </p>
+      </Section>
+
+      <Section title="3. Données collectées">
+        <ul>
+          <li><strong>Identité :</strong> nom complet, numéro de passeport ou de pièce d’identité, nationalité, date de naissance.</li>
+          <li><strong>Contact :</strong> adresse e-mail, numéro de téléphone/WhatsApp, adresse de résidence.</li>
+          <li><strong>Réservation :</strong> dates d’arrivée et de départ, nombre de personnes, demandes particulières, plateforme utilisée.</li>
+          <li><strong>Paiement :</strong> informations nécessaires au traitement des paiements (nous ne conservons pas les données de carte).</li>
+          <li><strong>Communication :</strong> historique des messages WhatsApp et des e-mails.</li>
+          <li><strong>Images et vidéos :</strong> photos ou vidéos partagées volontairement ou prises avec votre autorisation expresse.</li>
+          <li><strong>Navigation :</strong> adresse IP, type de navigateur, cookies, données d’utilisation du site.</li>
+          <li><strong>Avis et préférences :</strong> commentaires, notes et préférences exprimés par les hôtes.</li>
+        </ul>
+      </Section>
+
+      <Section title="4. Utilisation de vos données">
+        <ol>
+          <li>Gestion et confirmation des réservations.</li>
+          <li>Enregistrement des hôtes, exigé par la réglementation colombienne du tourisme.</li>
+          <li>Communication avant, pendant et après le séjour.</li>
+          <li>Facturation et comptabilité.</li>
+          <li>Respect des obligations légales et fiscales envers les autorités colombiennes.</li>
+          <li>Communications commerciales et promotions (uniquement avec votre accord exprès ; désinscription possible à tout moment).</li>
+          <li>Amélioration des services et de l’expérience des hôtes.</li>
+          <li>Publication d’avis ou de témoignages (uniquement avec votre autorisation expresse).</li>
+          <li>Publication de photos ou de vidéos sur les réseaux sociaux (uniquement avec votre autorisation expresse).</li>
+          <li>Sécurité de l’établissement et des hôtes.</li>
+        </ol>
+      </Section>
+
+      <Section title="5. Vos droits">
+        <p>
+          En vertu de la loi colombienne 1581 de 2012, vous avez le droit :
+        </p>
+        <ul>
+          <li><strong>d’accéder</strong> aux données personnelles que nous détenons ;</li>
+          <li><strong>de mettre à jour</strong> vos données si elles sont inexactes ou incomplètes ;</li>
+          <li><strong>de rectifier</strong> les données incorrectes ;</li>
+          <li><strong>de supprimer</strong> vos données lorsqu’aucune obligation légale n’impose de les conserver ;</li>
+          <li><strong>de retirer votre consentement</strong> lorsqu’aucune obligation légale ne s’y oppose ;</li>
+          <li><strong>de déposer une plainte</strong> auprès de la Superintendencia de Industria y Comercio (SIC).</li>
+        </ul>
+        <p>
+          Pour exercer vos droits, contactez-nous :
+        </p>
+        <ul>
+          <li><a href="mailto:hola@sancibrian.com">hola@sancibrian.com</a></li>
+          <li><a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer">+57 305 328 3357</a></li>
+        </ul>
+        <p>
+          Nous répondons aux <strong>demandes d’information sous 10 jours ouvrables</strong> et aux{" "}
+          <strong>réclamations sous 15 jours ouvrables</strong>.
+        </p>
+      </Section>
+
+      <Section title="6. Partage des données">
+        <p>
+          Nous pouvons partager vos données avec :
+        </p>
+        <ul>
+          <li>les plateformes de réservation (Airbnb, Booking.com), lorsque la réservation a été faite par leur intermédiaire ;</li>
+          <li>les prestataires qui traitent des données pour notre compte (paiement, e-mail, organisation des transports), dans le cadre d’accords de confidentialité ;</li>
+          <li>les autorités publiques colombiennes, lorsque la loi l’exige.</li>
+        </ul>
+        <p>
+          Nous <strong>ne vendons, ne cédons et ne transférons pas</strong> vos données personnelles à des tiers à des fins commerciales sans votre accord exprès.
+        </p>
+      </Section>
+
+      <Section title="7. Durée de conservation">
+        <ul>
+          <li>Données des hôtes : 5 ans au minimum (obligations comptables et fiscales colombiennes).</li>
+          <li>Communications commerciales : jusqu’au retrait de votre consentement.</li>
+          <li>Données de navigation et cookies : 12 mois au maximum.</li>
+        </ul>
+      </Section>
+
+      <Section title="8. Sécurité">
+        <p>
+          Nous appliquons des mesures techniques et organisationnelles pour protéger vos données contre tout accès non autorisé, perte ou altération : stockage chiffré, accès restreint, protocole HTTPS et formation du personnel.
+        </p>
+      </Section>
+
+      <Section title="9. Cookies">
+        <p>
+          sancibrian.com utilise des cookies pour améliorer l’expérience de navigation et analyser le trafic. Vous pouvez configurer votre navigateur pour les refuser, mais certaines fonctions du site pourraient en être affectées.
+        </p>
+      </Section>
+
+      <Section title="10. Mineurs">
+        <p>
+          Nous ne collectons pas délibérément de données directement auprès de personnes de moins de 18 ans. Lorsqu’une réservation comprend des mineurs, les données sont fournies par leur représentant légal, qui assume la responsabilité de l’autorisation.
+        </p>
+      </Section>
+
+      <Section title="11. Modifications">
+        <p>
+          Nous pouvons modifier cette politique à tout moment. Les changements seront publiés sur{" "}
+          <a href="https://sancibrian.com" target="_blank" rel="noopener noreferrer">sancibrian.com</a>{" "}
+          et communiqués par e-mail aux personnes enregistrées au moins 10 jours avant leur entrée en vigueur.
+        </p>
+      </Section>
+
+      <Section title="12. Entrée en vigueur">
+        <p>
+          Cette politique est en vigueur depuis le <strong>1er mars 2026</strong>.
+        </p>
+      </Section>
+
+      <div className="mt-12 p-6 bg-arena-light rounded-xl text-sm text-oscuro/70">
+        <p className="font-semibold text-oscuro mb-2">Contact du responsable du traitement</p>
+        <p>
+          Dehyl SAS — NIT 901.563.857-9<br />
+          Cabaña Sancibrian, Sapzurro, Chocó, Colombie<br />
           <a href="mailto:hola@sancibrian.com" className="text-caribe">hola@sancibrian.com</a>{" "}
           ·{" "}
           <a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer" className="text-caribe">

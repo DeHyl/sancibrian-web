@@ -185,7 +185,7 @@ export default function HowToGetHerePage() {
                 <p className="text-oscuro">{t.boatToCapurgana}</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow">
-                <div className="text-3xl font-bold text-caribe mb-2">1.5 hrs</div>
+                <div className="text-3xl font-bold text-caribe mb-2">{locale === "fr" ? "1 h 30" : "1.5 hrs"}</div>
                 <p className="text-oscuro">{t.boatFromNecoclí}</p>
               </div>
             </div>
