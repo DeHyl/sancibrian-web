@@ -5,10 +5,21 @@ import Image from "next/image";
 import Link from "next/link";
 import { CONTACT } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { useLightbox, ZoomButton } from "@/components/Lightbox";
+
+const SAPZURRO_IMAGES = [
+  { url: "/images/sapzurro/beach-1.jpg", alt: "Sapzurro beach" },
+  { url: "/images/sapzurro/beach-2.jpg", alt: "Crystal waters" },
+  { url: "/images/sapzurro/beach-3.jpg", alt: "Beach view" },
+  { url: "/images/sapzurro/beach-4.jpg", alt: "Tropical paradise" },
+  { url: "/images/sapzurro/path.jpg", alt: "Jungle path" },
+  { url: "/images/hero/hero-2.jpg", alt: "Sunset" },
+];
 
 export default function SapzurroPage() {
   const { dict, locale } = useDictionary();
   const t = dict.sapzurro;
+  const { open, lightbox } = useLightbox(SAPZURRO_IMAGES);
 
   return (
     <div className="min-h-screen">
@@ -131,14 +142,7 @@ export default function SapzurroPage() {
               {dict.gallery.subtitle}
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                { url: "/images/sapzurro/beach-1.jpg", alt: "Sapzurro beach" },
-                { url: "/images/sapzurro/beach-2.jpg", alt: "Crystal waters" },
-                { url: "/images/sapzurro/beach-3.jpg", alt: "Beach view" },
-                { url: "/images/sapzurro/beach-4.jpg", alt: "Tropical paradise" },
-                { url: "/images/sapzurro/path.jpg", alt: "Jungle path" },
-                { url: "/images/hero/hero-2.jpg", alt: "Sunset" },
-              ].map((image, index) => (
+              {SAPZURRO_IMAGES.map((image, index) => (
                 <motion.div
                   key={index}
                   initial={{ opacity: 0, scale: 0.9 }}
@@ -153,6 +157,7 @@ export default function SapzurroPage() {
                     fill
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
+                  <ZoomButton alt={image.alt} onClick={() => open(index)} />
                 </motion.div>
               ))}
             </div>
@@ -240,6 +245,7 @@ export default function SapzurroPage() {
           <span>←</span> {dict.common.backToHome}
         </Link>
       </section>
+      {lightbox}
     </div>
   );
 }

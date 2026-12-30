@@ -6,6 +6,7 @@ import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { GALLERY_IMAGES } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { useLightbox, ZoomButton } from "@/components/Lightbox";
 
 export default function Gallery() {
   const ref = useRef(null);
@@ -13,6 +14,7 @@ export default function Gallery() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const { dict } = useDictionary();
   const t = dict.gallery;
+  const { open, lightbox } = useLightbox(GALLERY_IMAGES);
 
   return (
     <section ref={ref} className="section-container bg-arena">
@@ -67,10 +69,12 @@ export default function Gallery() {
                   </p>
                 </div>
               </div>
+              <ZoomButton alt={image.alt} onClick={() => open(index)} />
             </motion.div>
           );
         })}
       </div>
+      {lightbox}
     </section>
   );
 }

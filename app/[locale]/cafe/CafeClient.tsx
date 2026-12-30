@@ -5,10 +5,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { CAFE_IMAGES, CONTACT } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { useLightbox, ZoomButton } from "@/components/Lightbox";
 
 export default function CafePage() {
   const { dict, locale } = useDictionary();
   const t = dict.cafe;
+  const space = useLightbox(CAFE_IMAGES.images.map((url, i) => ({ url, alt: `${t.title} ${i + 1}` })));
+  const menuImages = [
+    { url: "/images/food/cappuccino.webp", alt: t.premiumCoffee },
+    { url: "/images/food/breakfast.webp", alt: t.freshBreakfast },
+    { url: "/images/food/arepas.webp", alt: t.colombianArepas },
+    { url: "/images/food/fruit.webp", alt: t.tropicalFruits },
+  ];
+  const menu = useLightbox(menuImages);
 
   return (
     <div className="min-h-screen">
@@ -124,6 +133,7 @@ export default function CafePage() {
                     fill
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
+                  <ZoomButton alt={`${t.title} ${index + 1}`} onClick={() => space.open(index)} />
                 </motion.div>
               ))}
             </div>
@@ -148,6 +158,7 @@ export default function CafePage() {
               <div className="bg-white p-6 rounded-lg shadow-lg text-center">
                 <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
                   <Image src="/images/food/cappuccino.webp" alt="Cappuccino" fill className="object-cover" />
+                  <ZoomButton alt={t.premiumCoffee} onClick={() => menu.open(0)} />
                 </div>
                 <h3 className="text-xl font-bold text-caribe mb-2">{t.premiumCoffee}</h3>
                 <p className="text-oscuro">{t.premiumCoffeeDesc}</p>
@@ -156,6 +167,7 @@ export default function CafePage() {
               <div className="bg-white p-6 rounded-lg shadow-lg text-center">
                 <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
                   <Image src="/images/food/breakfast.webp" alt="Breakfast" fill className="object-cover" />
+                  <ZoomButton alt={t.freshBreakfast} onClick={() => menu.open(1)} />
                 </div>
                 <h3 className="text-xl font-bold text-caribe mb-2">{t.freshBreakfast}</h3>
                 <p className="text-oscuro">{t.freshBreakfastDesc}</p>
@@ -164,6 +176,7 @@ export default function CafePage() {
               <div className="bg-white p-6 rounded-lg shadow-lg text-center">
                 <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
                   <Image src="/images/food/arepas.webp" alt="Arepas" fill className="object-cover" />
+                  <ZoomButton alt={t.colombianArepas} onClick={() => menu.open(2)} />
                 </div>
                 <h3 className="text-xl font-bold text-caribe mb-2">{t.colombianArepas}</h3>
                 <p className="text-oscuro">{t.colombianArepasDesc}</p>
@@ -172,6 +185,7 @@ export default function CafePage() {
               <div className="bg-white p-6 rounded-lg shadow-lg text-center">
                 <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
                   <Image src="/images/food/fruit.webp" alt="Fresh Fruit" fill className="object-cover" />
+                  <ZoomButton alt={t.tropicalFruits} onClick={() => menu.open(3)} />
                 </div>
                 <h3 className="text-xl font-bold text-caribe mb-2">{t.tropicalFruits}</h3>
                 <p className="text-oscuro">{t.tropicalFruitsDesc}</p>
@@ -276,6 +290,8 @@ export default function CafePage() {
           <span>←</span> {dict.common.backToHome}
         </Link>
       </section>
+      {space.lightbox}
+      {menu.lightbox}
     </div>
   );
 }

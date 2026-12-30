@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CONTACT } from "@/lib/constants";
 import { useDictionary } from "@/lib/i18n/DictionaryProvider";
+import { useLightbox, ZoomButton } from "@/components/Lightbox";
 
 // Image mapping for each activity index
 const ACTIVITY_IMAGES: Record<number, string> = {
@@ -23,6 +24,11 @@ const ACTIVITY_IMAGES: Record<number, string> = {
 export default function ActivitiesPage() {
   const { dict, locale } = useDictionary();
   const t = dict.activities;
+  const images = t.items.map((item: { title: string }, i: number) => ({
+    url: ACTIVITY_IMAGES[i] ?? "/images/sapzurro/beach-2.jpg",
+    alt: item.title,
+  }));
+  const { open, lightbox } = useLightbox(images);
 
   return (
     <div className="min-h-screen">
@@ -85,11 +91,12 @@ export default function ActivitiesPage() {
               >
                 <div className="relative h-48 overflow-hidden">
                   <Image
-                    src={ACTIVITY_IMAGES[index] ?? "/images/sapzurro/beach-2.jpg"}
+                    src={images[index].url}
                     alt={activity.title}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
+                  <ZoomButton alt={activity.title} onClick={() => open(index)} />
                 </div>
                 <div className="p-6">
                   <h3 className="text-lg font-display font-bold text-caribe mb-2">
@@ -154,6 +161,7 @@ export default function ActivitiesPage() {
                     fill
                     className="object-cover"
                   />
+                  <ZoomButton alt={t.items[1]?.title} onClick={() => open(1)} />
                 </div>
                 <div>
                   <span className="inline-block text-sm font-semibold text-coral uppercase tracking-widest mb-3">
@@ -188,6 +196,7 @@ export default function ActivitiesPage() {
                     fill
                     className="object-cover"
                   />
+                  <ZoomButton alt={t.items[6]?.title} onClick={() => open(6)} />
                 </div>
               </div>
 
@@ -200,6 +209,7 @@ export default function ActivitiesPage() {
                     fill
                     className="object-cover"
                   />
+                  <ZoomButton alt={t.items[7]?.title} onClick={() => open(7)} />
                 </div>
                 <div>
                   <span className="inline-block text-sm font-semibold text-coral uppercase tracking-widest mb-3">
@@ -263,6 +273,7 @@ export default function ActivitiesPage() {
           <span>←</span> {dict.common.backToHome}
         </Link>
       </section>
+      {lightbox}
     </div>
   );
 }

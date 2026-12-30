@@ -173,6 +173,12 @@
     "title": "Galería",
     "subtitle": "Un vistazo al paraíso"
   },
+  "lightbox": {
+    "open": "Ampliar foto",
+    "close": "Cerrar",
+    "previous": "Foto anterior",
+    "next": "Foto siguiente"
+  },
   "testimonials": {
     "title": "Lo Que Dicen Nuestros Huéspedes",
     "description": "Experiencias reales de viajeros que han descubierto su propio paraíso en Cabaña Sancibrian.",
