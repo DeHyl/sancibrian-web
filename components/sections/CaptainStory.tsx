@@ -48,14 +48,16 @@ export default function CaptainStory() {
             {t.story}
           </motion.p>
 
-          <motion.blockquote
-            className="text-xl md:text-2xl font-display italic text-caribe border-l-4 border-bronze pl-6 py-4"
-            initial={{ opacity: 0, x: -20 }}
-            animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.5 }}
-          >
-            {t.quote}
-          </motion.blockquote>
+          {t.quote && (
+            <motion.blockquote
+              className="text-xl md:text-2xl font-display italic text-caribe border-l-4 border-bronze pl-6 py-4"
+              initial={{ opacity: 0, x: -20 }}
+              animate={isInView ? { opacity: 1, x: 0 } : {}}
+              transition={{ duration: 0.8, delay: 0.5 }}
+            >
+              {t.quote}
+            </motion.blockquote>
+          )}
         </motion.div>
 
         {/* Photo side */}
