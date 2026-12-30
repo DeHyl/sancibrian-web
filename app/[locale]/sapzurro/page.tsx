@@ -16,6 +16,7 @@ export async function generateMetadata({
     en: "Sapzurro, Colombia — The Caribbean's Best-Kept Secret | Cabaña Sancibrian",
     es: "Sapzurro, Colombia — El Secreto Mejor Guardado del Caribe | Cabaña Sancibrian",
     fr: "Sapzurro, Colombie : le secret le mieux gardé des Caraïbes | Cabaña Sancibrian",
+    de: "Sapzurro, Kolumbien: das bestgehütete Geheimnis der Karibik | Cabaña Sancibrian",
   });
 
   const description = dict.sapzurro.description;

@@ -18,11 +18,13 @@ export async function generateMetadata({
       en: "Privacy & Data Policy — Cabaña Sancibrian",
       es: "Política de Tratamiento de Datos — Cabaña Sancibrian",
       fr: "Politique de confidentialité | Cabaña Sancibrian",
+      de: "Datenschutzerklärung | Cabaña Sancibrian",
     }),
     description: pick(locale, {
       en: "Privacy and personal data treatment policy of Dehyl SAS — Cabaña Sancibrian, Sapzurro, Colombia.",
       es: "Política de tratamiento y protección de datos personales de Dehyl SAS — Cabaña Sancibrian, Sapzurro, Colombia. Cumplimiento Ley 1581 de 2012.",
       fr: "Politique de confidentialité et de protection des données personnelles de Dehyl SAS, Cabaña Sancibrian, Sapzurro, Colombie.",
+      de: "Erklärung zum Schutz personenbezogener Daten der Dehyl SAS, Cabaña Sancibrian, Sapzurro, Kolumbien.",
     }),
     robots: { index: false },
   };
@@ -50,7 +52,7 @@ export default async function PrivacyPage({
         </Link>
 
         <div className="bg-white rounded-2xl shadow-lg p-8 md:p-14 prose prose-slate max-w-none">
-          {pick(locale, { en: <PolicyEN />, es: <PolicyES />, fr: <PolicyFR /> })}
+          {pick(locale, { en: <PolicyEN />, es: <PolicyES />, fr: <PolicyFR />, de: <PolicyDE /> })}
         </div>
       </div>
     </div>
@@ -647,6 +649,166 @@ function PolicyFR() {
         <p>
           Dehyl SAS — NIT 901.563.857-9<br />
           Cabaña Sancibrian, Sapzurro, Chocó, Colombie<br />
+          <a href="mailto:hola@sancibrian.com" className="text-caribe">hola@sancibrian.com</a>{" "}
+          ·{" "}
+          <a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer" className="text-caribe">
+            +57 305 328 3357
+          </a>
+        </p>
+      </div>
+    </>
+  );
+}
+
+/* ─── GERMAN VERSION ──────────────────────────────────────── */
+function PolicyDE() {
+  return (
+    <>
+      <h1 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold text-oscuro mb-2 break-words">
+        Datenschutz&shy;erklärung
+      </h1>
+      <p className="text-sm text-oscuro/50 mb-10">
+        Version 1.0, gültig seit dem 1. März 2026
+      </p>
+
+      <p className="text-oscuro/70 italic mb-8 border-l-4 border-arena pl-4">
+        Diese Erklärung wird gemäß dem kolumbianischen Gesetz 1581 von 2012 zum Schutz
+        personenbezogener Daten herausgegeben. Rechtlich verbindlich ist der spanische Text unter{" "}
+        <a href="/es/privacy" className="text-caribe underline">/es/privacy</a>.
+      </p>
+
+      <Section title="1. Verantwortlicher">
+        <p>
+          <strong>Unternehmen:</strong> Dehyl SAS<br />
+          <strong>Steuernummer (NIT):</strong> 901.563.857-9<br />
+          <strong>Marke:</strong> Cabaña Sancibrian<br />
+          <strong>Adresse:</strong> Carrera 30 # 7a – 167 Int 706, Medellín, Antioquia, Colombia<br />
+          <strong>Website:</strong> <a href="https://sancibrian.com" target="_blank" rel="noopener noreferrer">sancibrian.com</a><br />
+          <strong>E-Mail:</strong>{" "}
+          <a href="mailto:hola@sancibrian.com">hola@sancibrian.com</a><br />
+          <strong>WhatsApp:</strong>{" "}
+          <a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer">+57 305 328 3357</a>
+        </p>
+      </Section>
+
+      <Section title="2. Rechtlicher Rahmen">
+        <p>
+          Diese Erklärung entspricht dem kolumbianischen Gesetz 1581 von 2012 (Schutz personenbezogener Daten), dem Dekret 1377 von 2013 und der kolumbianischen Verfassung (Artikel 15, Recht auf Habeas Data). Aufsichtsbehörde ist die <strong>Superintendencia de Industria y Comercio (SIC)</strong>.
+        </p>
+      </Section>
+
+      <Section title="3. Welche Daten wir erheben">
+        <ul>
+          <li><strong>Identitätsdaten:</strong> vollständiger Name, Reisepass- oder Ausweisnummer, Staatsangehörigkeit, Geburtsdatum.</li>
+          <li><strong>Kontaktdaten:</strong> E-Mail-Adresse, Telefon-/WhatsApp-Nummer, Wohnanschrift.</li>
+          <li><strong>Buchungsdaten:</strong> An- und Abreisedatum, Anzahl der Gäste, besondere Wünsche, genutzte Buchungsplattform.</li>
+          <li><strong>Zahlungsdaten:</strong> zur Zahlungsabwicklung erforderliche Angaben (wir speichern keine Kartendaten).</li>
+          <li><strong>Kommunikationsdaten:</strong> WhatsApp- und E-Mail-Verlauf.</li>
+          <li><strong>Bilder und Videos:</strong> freiwillig geteilte oder mit ausdrücklicher Genehmigung aufgenommene Fotos und Videos.</li>
+          <li><strong>Nutzungsdaten:</strong> IP-Adresse, Browsertyp, Cookies, Daten zur Nutzung der Website.</li>
+          <li><strong>Bewertungen und Vorlieben:</strong> Kommentare, Bewertungen und von Gästen geäußerte Vorlieben.</li>
+        </ul>
+      </Section>
+
+      <Section title="4. Wie wir Ihre Daten verwenden">
+        <ol>
+          <li>Verwaltung und Bestätigung von Buchungen.</li>
+          <li>Registrierung der Gäste gemäß den kolumbianischen Tourismusvorschriften.</li>
+          <li>Kommunikation vor, während und nach dem Aufenthalt.</li>
+          <li>Rechnungsstellung und Buchhaltung.</li>
+          <li>Erfüllung gesetzlicher und steuerlicher Pflichten gegenüber kolumbianischen Behörden.</li>
+          <li>Werbung und Angebote (nur mit Ihrer ausdrücklichen Einwilligung; Abmeldung jederzeit möglich).</li>
+          <li>Verbesserung unserer Leistungen und des Gästeerlebnisses.</li>
+          <li>Veröffentlichung von Bewertungen oder Erfahrungsberichten (nur mit ausdrücklicher Genehmigung).</li>
+          <li>Veröffentlichung von Fotos oder Videos in sozialen Netzwerken (nur mit ausdrücklicher Genehmigung).</li>
+          <li>Sicherheit der Unterkunft und der Gäste.</li>
+        </ol>
+      </Section>
+
+      <Section title="5. Ihre Rechte">
+        <p>
+          Nach dem kolumbianischen Gesetz 1581 von 2012 haben Sie das Recht auf:
+        </p>
+        <ul>
+          <li><strong>Auskunft</strong> über die von uns gespeicherten personenbezogenen Daten;</li>
+          <li><strong>Aktualisierung</strong> ungenauer oder unvollständiger Daten;</li>
+          <li><strong>Berichtigung</strong> falscher Daten;</li>
+          <li><strong>Löschung</strong> Ihrer Daten, sofern keine gesetzliche Aufbewahrungspflicht besteht;</li>
+          <li><strong>Widerruf Ihrer Einwilligung</strong>, sofern keine gesetzliche Pflicht entgegensteht;</li>
+          <li><strong>Beschwerde</strong> bei der Superintendencia de Industria y Comercio (SIC).</li>
+        </ul>
+        <p>
+          Um Ihre Rechte auszuüben, kontaktieren Sie uns unter:
+        </p>
+        <ul>
+          <li><a href="mailto:hola@sancibrian.com">hola@sancibrian.com</a></li>
+          <li><a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer">+57 305 328 3357</a></li>
+        </ul>
+        <p>
+          Wir beantworten <strong>Anfragen innerhalb von 10 Werktagen</strong> und{" "}
+          <strong>Beschwerden innerhalb von 15 Werktagen</strong>.
+        </p>
+      </Section>
+
+      <Section title="6. Weitergabe von Daten">
+        <p>
+          Wir können Ihre Daten weitergeben an:
+        </p>
+        <ul>
+          <li>Buchungsplattformen (Airbnb, Booking.com), wenn die Buchung über sie erfolgt ist;</li>
+          <li>Dienstleister, die Daten in unserem Auftrag verarbeiten (Zahlungsabwicklung, E-Mail-Dienste, Organisation des Transports), im Rahmen von Vertraulichkeitsvereinbarungen;</li>
+          <li>kolumbianische Behörden, wenn dies gesetzlich vorgeschrieben ist.</li>
+        </ul>
+        <p>
+          Ohne Ihre ausdrückliche Einwilligung <strong>verkaufen, überlassen oder übermitteln wir</strong> Ihre personenbezogenen Daten <strong>nicht</strong> zu kommerziellen Zwecken an Dritte.
+        </p>
+      </Section>
+
+      <Section title="7. Speicherdauer">
+        <ul>
+          <li>Gästedaten: mindestens 5 Jahre (kolumbianische Buchhaltungs- und Steuerpflichten).</li>
+          <li>Werbliche Kommunikation: bis zum Widerruf Ihrer Einwilligung.</li>
+          <li>Nutzungsdaten und Cookies: höchstens 12 Monate.</li>
+        </ul>
+      </Section>
+
+      <Section title="8. Sicherheit">
+        <p>
+          Wir schützen Ihre Daten mit technischen und organisatorischen Maßnahmen vor unbefugtem Zugriff, Verlust oder Veränderung, darunter verschlüsselte Speicherung, beschränkter Zugriff, HTTPS und Schulung des Personals.
+        </p>
+      </Section>
+
+      <Section title="9. Cookies">
+        <p>
+          sancibrian.com verwendet Cookies, um das Nutzungserlebnis zu verbessern und den Datenverkehr zu analysieren. Sie können Cookies in Ihrem Browser ablehnen; dies kann jedoch Funktionen der Website beeinträchtigen.
+        </p>
+      </Section>
+
+      <Section title="10. Minderjährige">
+        <p>
+          Wir erheben nicht bewusst Daten direkt von Personen unter 18 Jahren. Umfasst eine Buchung Minderjährige, werden die Daten von ihrem gesetzlichen Vertreter bereitgestellt, der die Verantwortung für die Einwilligung trägt.
+        </p>
+      </Section>
+
+      <Section title="11. Änderungen">
+        <p>
+          Wir können diese Erklärung jederzeit ändern. Änderungen werden auf{" "}
+          <a href="https://sancibrian.com" target="_blank" rel="noopener noreferrer">sancibrian.com</a>{" "}
+          veröffentlicht und registrierten Personen mindestens 10 Tage vor Inkrafttreten per E-Mail mitgeteilt.
+        </p>
+      </Section>
+
+      <Section title="12. Inkrafttreten">
+        <p>
+          Diese Erklärung gilt seit dem <strong>1. März 2026</strong>.
+        </p>
+      </Section>
+
+      <div className="mt-12 p-6 bg-arena-light rounded-xl text-sm text-oscuro/70">
+        <p className="font-semibold text-oscuro mb-2">Kontakt des Verantwortlichen</p>
+        <p>
+          Dehyl SAS — NIT 901.563.857-9<br />
+          Cabaña Sancibrian, Sapzurro, Chocó, Kolumbien<br />
           <a href="mailto:hola@sancibrian.com" className="text-caribe">hola@sancibrian.com</a>{" "}
           ·{" "}
           <a href="https://wa.me/573053283357" target="_blank" rel="noopener noreferrer" className="text-caribe">

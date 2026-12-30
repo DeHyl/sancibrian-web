@@ -16,6 +16,7 @@ export async function generateMetadata({
     en: "Hangar Café & Coworking Space in Sapzurro | Cabaña Sancibrian",
     es: "Hangar Café & Coworking en Sapzurro | Cabaña Sancibrian",
     fr: "Hangar Café et coworking à Sapzurro | Cabaña Sancibrian",
+    de: "Hangar Café und Coworking in Sapzurro | Cabaña Sancibrian",
   });
 
   const description = dict.cafe.description;

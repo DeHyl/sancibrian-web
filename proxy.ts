@@ -15,9 +15,11 @@ export function proxy(request: NextRequest) {
   const acceptLang = (request.headers.get("accept-language") || "").toLowerCase();
   const preferred = acceptLang.startsWith("fr")
     ? "fr"
-    : acceptLang.includes("es")
-      ? "es"
-      : defaultLocale;
+    : acceptLang.startsWith("de")
+      ? "de"
+      : acceptLang.includes("es")
+        ? "es"
+        : defaultLocale;
 
   // Redirect: /cabin -> /en/cabin
   const url = request.nextUrl.clone();

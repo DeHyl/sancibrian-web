@@ -16,6 +16,7 @@ export async function generateMetadata({
     en: "How to Get to Sapzurro, Colombia 2026 — Complete Guide | Cabaña Sancibrian",
     es: "Cómo Llegar a Sapzurro, Colombia 2026 — Guía Completa | Cabaña Sancibrian",
     fr: "Comment aller à Sapzurro, Colombie, en 2026 : guide complet | Cabaña Sancibrian",
+    de: "Anreise nach Sapzurro, Kolumbien 2026: der komplette Leitfaden | Cabaña Sancibrian",
   });
 
   const description = dict.howToGetHere.intro;

@@ -179,6 +179,7 @@ export default function Footer() {
                 en: "Privacy & Data Policy",
                 es: "Política de Tratamiento de Datos",
                 fr: "Politique de confidentialité",
+                de: "Datenschutzerklärung",
               })}
             </Link>
             {" · "}
